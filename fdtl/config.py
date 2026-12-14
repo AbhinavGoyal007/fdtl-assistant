@@ -35,8 +35,9 @@ EMBED_DIM = 768
 EMBED_QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
 RERANK_MODEL = os.environ.get("FDTL_RERANK_MODEL", "jinaai/jina-reranker-v1-turbo-en")
 
-ANSWER_MODEL = os.environ.get("FDTL_ANSWER_MODEL", "claude-opus-5-5")
-ANSWER_EFFORT = os.environ.get("FDTL_ANSWER_EFFORT", "medium")
+ANSWER_MODEL = os.environ.get("FDTL_ANSWER_MODEL", "claude-haiku-5-5")
+# "high" suits answers that must follow strict citation rules; Haiku's own default is "medium".
+ANSWER_EFFORT = os.environ.get("FDTL_ANSWER_EFFORT", "high")
 
 # How many candidates each search returns, and how many passages go to the model.
 CANDIDATES = int(os.environ.get("FDTL_CANDIDATES", "30"))

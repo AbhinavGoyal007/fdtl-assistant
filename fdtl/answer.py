@@ -136,16 +136,19 @@ def answer(
     today = today or dt.date.today()
     client = client or anthropic.Anthropic()
     started = time.perf_counter()
+    request: dict = {
+        "model": config.ANSWER_MODEL,
+        "max_tokens": 16000,
+        "system": SYSTEM,
+        "output_config": {"effort": config.ANSWER_EFFORT},
+        "messages": [{"role": "user", "content": build_content(result, today)}],
+    }
+    if not config.ANSWER_MODEL.startswith("claude-haiku"):
+        # Larger models can hand a declined request to another model on the server.
+        # Haiku has no such fallback (a list of fallback models is rejected), so a decline is shown as is.
+        request |= {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
     try:
-        response = client.beta.messages.create(
-            model=config.ANSWER_MODEL,
-            max_tokens=16000,
-            system=SYSTEM,
-            output_config={"effort": config.ANSWER_EFFORT},
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
-            messages=[{"role": "user", "content": build_content(result, today)}],
-        )
+        response = client.beta.messages.create(**request)
     except TypeError as error:
         # The SDK raises TypeError before sending when it finds no key, token or sign-in.
         if "authentication" in str(error):
