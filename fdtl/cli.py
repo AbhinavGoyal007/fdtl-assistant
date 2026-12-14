@@ -88,13 +88,25 @@ def cmd_search(args) -> int:
 
 
 def cmd_ask(args) -> int:
-    from .answer import answer
+    from .answer import answer, has_api_credentials
+    from .evaluate import find_saved_answer
     from .search import search
     from .trace import save_trace
 
     today = dt.date.today()
     result = search(args.question, _as_of(args.as_of, today))
-    ans = answer(result, today)
+    if has_api_credentials():
+        ans = answer(result, today)
+    else:
+        saved = find_saved_answer(result.query, result.as_of)
+        if saved is None:
+            print(
+                "No ANTHROPIC_API_KEY is set and there is no saved answer for this question; search results:\n"
+            )
+            _print_candidates(result, 8)
+            return 1
+        ans, run_name = saved
+        print(f"(no API key: saved answer from eval run '{run_name}', {ans.model})\n")
     path = save_trace(result, ans, today)
     if args.json:
         print(path.read_text(encoding="utf-8"))

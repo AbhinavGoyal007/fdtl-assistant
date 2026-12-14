@@ -41,6 +41,16 @@ export default function App() {
 
   useEffect(() => {
     listDocuments().then(setDocs).catch((e: Error) => setError(e.message));
+    // A link such as /?q=...&as_of=2025-12-20 (or as_of=all) asks the question on load.
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+    if (q) {
+      const scope = params.get("as_of") || today();
+      if (scope === "all") setMode("all");
+      else setDate(scope);
+      submit(q, scope);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   async function submit(text = question, scope: string = mode === "all" ? "all" : date) {
@@ -203,7 +213,7 @@ function Stages({ candidates, sent, cited }: { candidates: Candidate[]; sent: st
   const sentSet = new Set(sent);
   const rows = [...candidates].sort((a, b) => (a.rerank_rank ?? 999) - (b.rerank_rank ?? 999)).slice(0, 12);
   return (
-    <details className="stages">
+    <details className="stages" open={new URLSearchParams(window.location.search).has("stages")}>
       <summary>How these passages were found</summary>
       <table>
         <thead>
