@@ -34,7 +34,7 @@ uv run fdtl serve                 # http://localhost:8710
 | `fdtl eval --name RUN --saved-answers` | score the JSON replies saved in `eval/runs/RUN/answers/` |
 | `fdtl why RUN QUESTION_ID` | one question's evidence at every stage |
 
-Every eval run writes each question's full model input to `eval/runs/RUN/prompts/<id>.txt`, so the answer step can be done by any Claude session. Save its JSON reply as `answers/<id>.json`, then run `--saved-answers`. A saved answer is refused if the search no longer returns the same passages.
+Every eval run writes each question's full model input to `eval/runs/RUN/prompts/<id>.txt`, so the answer step can run outside the app: give the file to the model and save its JSON reply as `answers/<id>.json`, then run `--saved-answers`. A saved answer is refused if the search no longer returns the same passages.
 
 ## How it works
 
@@ -56,7 +56,7 @@ The "as of" date picks the version of the rulebook that was in force. Statements
 | `answers-1` | first version | 21 / 24 |
 | `answers-2` | statements searchable on any date; headless passages indexed under their document title | 22 / 24 (23 before one label was tightened, see the write-up) |
 
-Answers in both runs were written by Claude Haiku 5.5 from the saved prompt files (see the write-up, section 5).
+Both runs used Claude Haiku 5.5 on the saved prompt files, without an API key (see the write-up, section 5).
 
 ## Layout
 

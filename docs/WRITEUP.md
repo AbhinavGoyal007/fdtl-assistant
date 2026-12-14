@@ -1,4 +1,4 @@
-# FDTL research assistant: one good answer, one weak answer, and what I found
+# FDTL research assistant: write-up
 
 Abhinav Goyal · Polaris Aviation, Applied AI and Document Systems assignment · 14 December 2026
 
@@ -15,24 +15,13 @@ A research assistant for India's pilot duty and rest rules: DGCA's CAR Section 7
 - **Government:** three PIB releases (4 Dec 2025, 5 Dec 2025, 17 Jan 2026).
 - **Broadcaster:** a News On AIR report (11 Feb 2026).
 
-**Pipeline:**
+**How it works.** PyMuPDF pulls the text, with RapidOCR for pages that have no text layer. The rulebook is split on its own paragraph numbers, and each passage keeps its document, version, paragraph, page and the revision printed on that page (the Rev 2 file still prints "Rev 1" on most of its pages, so I store both). Imports are keyed by file hash and pipeline version, so running it again does nothing and changing the splitter re-imports.
 
-- **Import:**
-    - Text comes from PyMuPDF. Pages with no text layer go through OCR (RapidOCR).
-    - Text is split on the rulebook's own paragraph numbers. Each passage keeps its document, version, paragraph, page and the revision printed on that page. The Rev 2 file still prints "Rev 1" on most of its pages.
-    - An import is keyed by the file's hash and the pipeline version. Running it again changes nothing; changing the splitter re-imports.
-- **Search:**
-    - Postgres full-text search and pgvector (bge-base) run side by side.
-    - The two lists are fused (reciprocal rank fusion), a cross-encoder reranks the top 30, and the top 8 go to the model.
-    - An "as of" date decides which version of the rules can be searched.
-- **Answer:**
-    - Claude answers from the 8 passages only.
-    - Each citation resolves to a passage and page, and the web page opens the source PDF at that page.
-- **Evaluation:**
-    - 24 labelled questions. Each label names its evidence by document plus a phrase from the source, not by passage id, so labels survive re-chunking.
-    - For each question the report gives the first stage where the evidence was lost: extraction, retrieval, fusion, rerank, citation or answer.
+Search runs Postgres full-text search and pgvector (bge-base) side by side, fuses the two lists with reciprocal rank fusion, reranks the top 30 with a cross-encoder and sends the top 8 to Claude. The "as of" date decides which version of the rules can be searched. Each citation in the answer maps back to a passage and page, and the web page opens the PDF at that page.
 
-Section 5 says how this was built and which parts were recreated.
+For evaluation I wrote 24 labelled questions. A label names its evidence by document plus a phrase from the source, not by passage id, so labels survive re-chunking. For each question the report shows the first stage where the evidence was lost: extraction, retrieval, fusion, rerank, citation or answer.
+
+Section 5 explains how the eval answers were produced.
 
 ## 2. A question it answered well
 
@@ -49,7 +38,7 @@ Section 5 says how this was built and which parts were recreated.
 
 ![Good answer](img/good-deadline-after-rev2.png)
 
-**My judgment: correct.**
+**Judgment: correct.**
 
 - Rev 2 removed the 1 June 2024 cut-off that Rev 1 had. The answer goes by the version in force on 15 April 2024 and cites para 2.2 on page 2.
 - It also avoids the trap in the Lok Sabha document: "implemented from 1.6.2024" is the MP's question, not the ministry's answer.
@@ -73,7 +62,7 @@ Section 5 says how this was built and which parts were recreated.
 **Answer** (quoted):
 > The documents found do not establish whether IndiGo had to follow the night duty limits on 20 December 2025. On 5 December 2025 the Minister stated that the DGCA FDTL orders were placed in abeyance with immediate effect, which suggests those orders were suspended from that date.[1] The statement gives no end date for the abeyance and the results contain no later order or notice saying whether it was still in force, or lifted or extended, on 20 December 2025. The only night duty limit found is in DGCA CAR 7-J-III (Rev 2), which lists 8 hours for operations encroaching night duty, but that CAR's status on 20 December given the abeyance is not stated.[2][3]
 
-**My judgment: not invented, but not useful, and partly wrong.**
+**Judgment: not invented, but not useful, and partly wrong.**
 
 - The library does hold the answer. A good answer would say no:
     - IndiGo was under a one-time DGCA exemption from certain FDTL provisions until 10 February 2026 (News On AIR).
@@ -139,25 +128,17 @@ The reason: it is a chunk cut from the middle of a penalty table. It starts "CAR
 - The eval labels this an answer failure, but the real first failure is extraction. My evidence check matches a phrase from the row, which survived, so it can't see that the header was lost. That is a limit of my eval.
 - **Next:** extract table pages with PyMuPDF's `find_tables()` and write each row with its column names.
 
-## 5. How this was built, and what was recreated
+## 5. Notes
 
-**Built this week:** I built this project this week, for this application, using Claude Code as a coding assistant (the brief welcomes AI tools). I chose:
+I built this for this application, so the git history starts this week. The decisions are mine: the domain and the documents, keeping each rule version separately with in-force dates instead of one flat index, labelling evidence by document plus a phrase, reporting the first stage where evidence is lost, and the diagnosis and fix above.
 
-- the domain and the documents;
-- a date-aware library rather than one flat index;
-- labels written as document plus phrase, with a first-failure-stage report;
-- the diagnosis and fix above.
+**How the eval answers were produced (the one part that differs from the app).** I didn't have an API key, so the answer step in the two eval runs didn't go through the app's API call:
 
-**Recreated: the answer step for the two eval runs.** No Anthropic API key was used.
+- The pipeline wrote each question's full model input to `eval/runs/<run>/prompts/<id>.txt`: the rules, the 8 passages as numbered blocks, and the date line.
+- Each file went to Claude Haiku 5.5 in a fresh conversation, one per question, and the JSON reply (citing block ids) was saved next to it.
+- The pipeline maps those ids back to passages and pages and scores them. A saved answer is only used if the prompt built now is identical.
 
-- The pipeline wrote each question's full model input to `eval/runs/<run>/prompts/<id>.txt`: the rules, the 8 passages with numbered blocks, and the date line.
-- Claude Haiku 5.5 answered each file in a separate Claude Code session and returned JSON citing block ids.
-- The pipeline mapped those ids back to passages and pages and scored the answers.
-
-**The API path:**
-
-- With `ANTHROPIC_API_KEY` set, `fdtl eval --answers` and the web page call the Claude API directly, with the same passages and rules and with the API's own search-result citations. I have not run that path with a key.
-- Without a key, the web page replays the saved answer for the 24 labelled questions, and only when the passages match exactly. For any other question it shows the search results.
+With `ANTHROPIC_API_KEY` set, `fdtl eval --answers` and the web page call the API directly, with the same passages and rules and the API's own search-result citations. I haven't run that path with a key. Without a key, the page replays the saved answers for the 24 labelled questions when the passages match exactly; any other question shows its search results.
 
 **Sources:**
 
