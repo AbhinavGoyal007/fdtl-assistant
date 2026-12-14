@@ -1,0 +1,88 @@
+# The library. Each entry is one source file. Dates come from the documents themselves.
+# in_force_to / superseded_by record when a later version replaced this one in DGCA's rulebook.
+
+- id: car-7j3-2024-rev1
+  library: dgca-car
+  title: "Civil Aviation Requirement, Section 7, Series J, Part III, Issue III, Rev 1: Duty Period, Flight Duty Period, Flight Time Limitations and Prescribed Rest Periods – Flight Crew Engaged in Scheduled Air Transport Operations"
+  short_title: "DGCA CAR 7-J-III (Rev 1)"
+  issuer: Directorate General of Civil Aviation
+  version_label: "Issue III, Rev 1"
+  issued_on: 2024-01-08
+  in_force_from: 2024-01-08
+  in_force_to: 2024-03-26
+  superseded_by: car-7j3-2024-rev2
+  url: "https://www.dgca.gov.in/digigov-portal/Upload?flag=iframeAttachView&attachId=YUKKrHOBzBr0RZyThH2OXw%3D%3D"
+  file: car-7j3-2024-rev1.pdf
+  sha256: 0c0c86dd5c172c8996353578e0b12cb409905936ca3c389bbf781ea3e21d605a
+
+- id: car-7j3-2024-rev2
+  library: dgca-car
+  title: "Civil Aviation Requirement, Section 7, Series J, Part III, Issue III, Rev 2: Duty Period, Flight Duty Period, Flight Time Limitations and Prescribed Rest Periods – Flight Crew Engaged in Scheduled Air Transport Operations"
+  short_title: "DGCA CAR 7-J-III (Rev 2)"
+  issuer: Directorate General of Civil Aviation
+  version_label: "Issue III, Rev 2"
+  issued_on: 2024-03-26
+  in_force_from: 2024-03-26
+  url: "https://images.assettype.com/barandbench/2025-12-05/t1ej91il/DGCA_CAR_.pdf"
+  file: car-7j3-2024-rev2.pdf
+  sha256: aaa334608613673045e0de6f07486fefd062c3c9152bf41f019d926f5bcf4788
+  notes: "Copy published by Bar & Bench. Pages 1-2 are marked Rev 2 (26 Mar 2024); the other pages still carry their Rev 1 (8 Jan 2024) marking."
+
+- id: ls-au485-2024-07-25
+  library: parliament
+  title: "Lok Sabha Unstarred Question No. 485, Pilot Duty Norms, answered by the Ministry of Civil Aviation"
+  short_title: "Lok Sabha Q485: Pilot duty norms"
+  issuer: Ministry of Civil Aviation (answer in Lok Sabha)
+  issued_on: 2024-07-25
+  url: "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU485_cGRUDK.pdf?source=lsapps"
+  file: ls-au485-2024-07-25.pdf
+  sha256: 9c98d9f4b25bb4927706363f1e1f7f7990004c3ae1af305d453e3cf3920bf6a4
+
+- id: pib-2199130-2025-12-04
+  library: government
+  title: "MoCA takes serious note of operational disruptions and cancellations of flights across IndiGo's network (PIB release 2199130)"
+  short_title: "PIB: Minister's review meeting with IndiGo"
+  issuer: Ministry of Civil Aviation (Press Information Bureau)
+  issued_on: 2025-12-04
+  url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2199130"
+  file: pib-2199130-2025-12-04.html
+  sha256: 96ea81a3b53ede9bc96c3b74fb2dac3c7907a75fd305f7306d7d6f646d693d35
+  text_start: "MoCA takes serious note"
+  text_end: "(Release ID"
+
+- id: pib-2199455-2025-12-05
+  library: government
+  title: "Statement by Minister of Civil Aviation Shri Ram Mohan Naidu on the Indigo Service Disruption (PIB release 2199455)"
+  short_title: "PIB: Minister's statement on the IndiGo disruption"
+  issuer: Ministry of Civil Aviation (Press Information Bureau)
+  issued_on: 2025-12-05
+  url: "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2199455"
+  file: pib-2199455-2025-12-05.html
+  sha256: 8b2d9bd34839e6a074009e6a43f67e7eb7b0f536f3d2a608c99a3160a12af81c
+  text_start: "Statement by Minister of Civil Aviation"
+  text_end: "(रिलीज़ आईडी"
+
+- id: pib-2215709-2026-01-17
+  library: government
+  title: "Indigo Flight Disruptions - December 2025: Findings, Enforcement Action and Systemic Reforms (PIB release 2215709)"
+  short_title: "PIB: IndiGo disruption findings and penalties"
+  issuer: Ministry of Civil Aviation (Press Information Bureau)
+  issued_on: 2026-01-17
+  url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215709"
+  file: pib-2215709-2026-01-17.html
+  sha256: 20c87043a8d2e8076abd6e9ba11b834bdfd11817831aa9fcc9d0f8638cd6be2e
+  text_start: "Indigo Flight Disruptions- December 2025"
+  text_end: "(Release ID"
+
+- id: newsonair-2026-02-11
+  library: government
+  title: "DGCA says temporary FDTL exemptions granted to IndiGo concludes (News On AIR)"
+  short_title: "News On AIR: IndiGo's FDTL exemptions end"
+  issuer: News On AIR (public broadcaster), reporting a DGCA statement
+  issued_on: 2026-02-11
+  url: "https://www.newsonair.gov.in/dgca-says-temporary-fdtl-exemptions-granted-to-indigo-concludes"
+  file: newsonair-2026-02-11.html
+  sha256: aa7d5c99dac8f262d9654ccec29a03cf584bfacf3ea46152edfd2396d303657c
+  text_start: "February 11, 2026 1:20 PM"
+  text_end: "Most Read"
+  notes: "A broadcaster's report of DGCA's statement, not DGCA's own text."

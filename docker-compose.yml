@@ -1,0 +1,17 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg16-bookworm
+    environment:
+      POSTGRES_USER: fdtl
+      POSTGRES_PASSWORD: fdtl
+      POSTGRES_DB: fdtl
+    ports:
+      - "127.0.0.1:5442:5432"
+    volumes:
+      - fdtl-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fdtl"]
+      interval: 2s
+      retries: 30
+volumes:
+  fdtl-db:

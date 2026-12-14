@@ -1,0 +1,38 @@
+[project]
+name = "fdtl-assistant"
+version = "0.1.0"
+description = "Cited answers about India's pilot duty and rest rules (DGCA FDTL), across rule versions and later orders."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "anthropic>=0.80",
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "psycopg[binary,pool]>=3.2",
+  "pgvector>=0.3",
+  "fastembed>=0.5",
+  "pymupdf>=1.24",
+  "rapidocr-onnxruntime>=1.3",
+  "pyyaml>=6",
+  "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+fdtl = "fdtl.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # the formatter wraps code; prompts and SQL keep their long lines
+
+[tool.hatch.build.targets.wheel]
+packages = ["fdtl"]

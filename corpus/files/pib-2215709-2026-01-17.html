@@ -1,0 +1,1626 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=2215709" /><meta property="og:description" content="Following the large-scale delays and cancellations reported by M/s IndiGo during the period from 3rd to 5th December 2025—resulting in the cancellation of 2,507 flights and delays of 1,852 flights and" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqausaa4qdd6ujqacqlqa5iaabvr72ha-f-8d21a8a21-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":27,"ak.ipv":6,"ak.proto":"h2","ak.rid":"116a7d04","ak.r":36268,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":52295,"ak.gh":"23.209.103.71","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1797253344","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==ftz8ew1uTUtCPrbf0ahPjcO/JNEmLAY6M4WkklRejOPvamV3RkNMtA+FuRJh9uc9psCliEMF9a4utoVg0o9xQyCNCeV7yt4PKREYU90t2dihKwg2KfQwrl6F7FktUvRWomYY3XMyBLwtHZYqPLtAut54OPaoPcUepI0Y8NDwilmckR23pZtOXzpOI3JH56tDY/hZ5AUFJXuhbzEXgzIDOkAaR1F/8DnKREbPlsa961cpq8Vl5QQe6CjaA1lMrCAyG0vdHeb/slzPqB7qh5sIdyfkd3FNv6etHZrAhmkZ9aPi4YVI9UbFsLBexGPruUtI6z87Eg7OR1VH7KGS6HCi1yhR8LXljoSzpyAKZkzBR/wvvtqqvUKc9S2HFFVWFPToHdkQQaisQimmCXYprBr2yh4LO0WVc8EasUrPfVvKg8E=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=2215709&amp;reg=3&amp;lang=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="AVIt9J70roki9AGjjnxIRBAekLrgm9phe2wklwSgD7zfIn65jwzYEeDpyDaY7VvL3kBysGBdxWjCYcbi19JZE5Q3QL0asKrHw6d9ivM3nzrXQ/3VZs3bFOLNLA/2ngdkUQFhdAALwuCFslbe8Qq92PiviNcdKCKxZUQ8mLUMqhVXhDMCQ/NyICBZU6N6bc2T1YIRxa9aCst1n9F1gEqMPJSTc1j+4QvrV0x/yRbOHI7AAWbqPsRypUsVJmcgjHnYmt0qaS22OOSu4vgVZnUkIzElI0A=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="2215709" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Civil Aviation
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              17 JAN 2026 8:46PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">Following the large-scale delays and cancellations reported by M/s IndiGo during the period from 3rd to 5th December 2025&mdash;resulting in the cancellation of 2,507 flights and delays</span> of<span style="color:black"> 1,852 flights</span> <span style="color:black">and causing inconvenience to over three lakh passengers stranded at various airports, on the directions of MoCA, a four-member Committee was constituted by DGCA to undertake a comprehensive review and assessment of the circumstances leading to the operational disruptions of M/s IndiGo.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Committee conducted a detailed inquiry and took statements of the relevant stakeholders and thoroughly studied the network planning, rostering and software&nbsp; being deployed by Indigo for the same.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The key findings of the Inquiry Committee were that</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">the primary causes for the disruption were over-optimisation of operations, inadequate regulatory preparedness along with deficiencies in system software support and shortcomings in management structure and operational control on the part of M/s IndiGo.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Committee observed that the airline&rsquo;s management failed to adequately identify planning deficiencies, maintain sufficient operational buffer, and effectively implement the revised Flight Duty Time Limitation (FDTL) provisions. These lapses resulted in widespread flight delays and large-scale cancellations, causing inconvenience to passengers.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Inquiry further noted an overriding focus on maximising utilisation of crew, aircraft, and network resources, which significantly reduced roster buffer margins. Crew rosters were designed to maximise duty periods, with increased reliance on dead-heading, tail swaps, extended duty patterns, and minimal recovery margins. This approach compromised roster integrity and adversely impacted operational resilience. The inquiry also included within its purview long term reform measures addressing systemic issues so that such incidents do not occur in the future and passengers are not put to any inconvenience.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The findings underscore the need for balanced operational planning, robust regulatory preparedness, and effective management oversight to ensure sustainable operations and passenger safety and convenience.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Committee&rsquo;s findings and recommendations were forwarded to MoCA. After due deliberations, DGCA has </span>undertaken the <span style="color:black">following enforcement actions:</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong><span style="color:black">Action against officials of Interglobe Aviation: </span></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong><span style="color:black">Caution to the CEO</span></strong><span style="color:black"> for inadequate overall oversight of flight operations and crisis management, <strong>Warning to the Accountable Manager</strong></span><strong> (<span style="color:black">COO)</span></strong><span style="color:black"> for failure to assess the impact of Winter Schedule 2025 and the revised FDTL CAR leading to widespread disruptions and <strong>Warning to the Senior Vice President (OCC)</strong> with directions to relieve him of current operational responsibilities and not</span> to <span style="color:black">assign any accountable position, for failure in systemic planning and timely implementation of revised FDTL provisions. </span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Additionally, <strong>Warnings have also been issued to Deputy Head&ndash;Flight Operations, AVP&ndash;Crew Resource Planning, and Director&ndash;Flight Operations</strong> for operational, supervisory, manpower planning, and roster management lapses. Further, M/s IndiGo has been directed to take appropriate action against any other personnel identified through its internal inquiry and submit a compliance report to DGCA.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition to individual enforcement actions, one time <strong>financial penalty is imposed on M/s Indigo </strong>Airlines for non-compliance with directions issued under Rule 133A of the Aircraft Rules, 1937, attracting penalties under the applicable statutory provisions as per following details:</span></span></p>
+
+<table align="center" border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="Table" style="border-collapse:collapse">
+	<thead>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Sl. No.</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR Reference</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Nature of Non-Compliance</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Penalty Prescribed</span></span></p>
+			</td>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">1</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 7/J/III (FDTL CAR)</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Failure to establish and effectively implement a scheme for compliance with limits of Flight Time, Flight Duty Period, Duty Period and Rest Periods; inadequate buffer margins in roster planning</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 7/J/III</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Failure to strike balance between commercial imperatives and crew members&rsquo; ability to work effectively</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">3</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 8/O/VII &ndash; Part A (General)</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Non-compliance with instructions outlining responsibilities of operations personnel pertaining to the conduct of flight operations</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">4</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 8/O/II &ndash; Para 3.1.4</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Improper delegation and exercise of operational control responsibilities contrary to approved methods</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">5</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 3/C/II &ndash; Annexure III, Para 1</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Failure of accountable management to ensure overall functioning, financing, and conduct of operations to DGCA standards</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">6</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 3/C/II &ndash; Annexure III, Para 2.4</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Post holders failed to discharge duties with adequate understanding of aviation safety standards, CARs, and operational manuals</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">In addition for </span><strong style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">continued non-compliance</strong><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> with the provisions of CAR 7/J/III (Revised FDTL CAR) Para 3.11 and Para 6.1.4) for a period of 68 days, i.e., from 05 December 2025 to 10 February 2026 (both days inclusive).</span></p>
+
+<p style="margin-left:0cm; margin-right:0cm"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Daily Penalty: ₹30,00,000<br />
+Total Days of Non-Compliance: 68 days<br />
+Total Penalty for Continued Non-Compliance:<br />
+68 &times; ₹30,00,000 = ₹20,40,00,000/-<br />
+(Rupees Twenty Crore Forty Lakh Only)</span></span></p>
+
+<table align="center" border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="Table" style="border-collapse:collapse">
+	<thead>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>Component</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; Amount</strong></span></span></p>
+			</td>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>One-time systemic penalties</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; ₹1.80 crore</strong></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>Continued non-compliance penalty</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; ₹20.40 crore</strong></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>Total Penalty Imposed</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; ₹22.20 crore</strong></span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>(Rupees Twenty-Two Crore Twenty Lakh Only)</strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition to the above, Indigo has been ordered to pledge a bank guarantee of ₹ 50 crore in favour of DGCA, to ensure compliance with the directives and long term systemic correction. The <strong>Bank Guarantee&ndash;linked reform framework of ₹50 crore titled the</strong> <strong>IndiGo Systemic Reform Assurance Scheme (ISRAS)</strong> for IndiGo, under which phased release of the Bank Guarantee is strictly tied to DGCA-verified implementation of reforms across four pillars&mdash;leadership and governance (₹10 crore upon certification within 3 months), manpower planning, rostering and fatigue-risk management (₹15 crore linked to initial and sustained compliance over 6 months), digital systems and operational resilience (₹15 crore upon acceptance of upgrades and safeguards within 9 months), and board-level oversight with sustained compliance (₹10 crore after six months of continued adherence over a 9&ndash;15 month period). Release of the bank guarantee will be contingent upon independent verification and certification by DGCA at each stage. This has been undertaken to ensure that systemic reforms being undertaken are closely monitored by MoCA and DGCA in coordination with senior management of Indigo in the interest of&nbsp; aviation ecosystem improvement.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><a name="_heading=h.s8ht6l8rbg74"></a>DGCA also recognizes that the turnaround achieved by M/s IndiGo was notably swift, and the airline was able to restore its operations to normal levels within a very short period of time. DGCA also recognises that apart from ensuring timely refunds and CAR compensation to the affected passengers, on the directions of MoCA Indigo has additionally extended a &lsquo;Gesture of Care&rsquo; (GoC) voucher of&nbsp; ₹10,000 having a validity of 12 months for flights that were cancelled or delayed by more than 3 hours from 3<sup>rd</sup> to 5<sup>th</sup> December 2025.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Further, on the directions of MoCA, an internal inquiry is being undertaken to identify and implement systemic improvements within the DGCA. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">DGCA reiterates that safety and regulatory compliance remains paramount, and that all enforcement actions are directed towards strengthening systemic resilience and ensuring sustained operational safety in civil aviation, ensuring that the legitimate interests and well-being of pilots, crew and other operational personnel are duly safeguarded.</span></span></p>
+
+<p style="text-align:center">***</p>
+
+<p style="text-align:justify"><strong>Divyanshu Kumar</strong></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 2215709)</span>
+                <span id="lblViews">Visitor Counter : 7138</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2215765' target="_blank">
+                            Malayalam </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2216151' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2215772' target="_blank">
+                            हिन्दी </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2215942' target="_blank">
+                            Marathi </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2215728' target="_blank">
+                            Gujarati </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2215709"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2215709"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2215709"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2215709"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2215709"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Civil Aviation
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          17 JAN 2026 8:46PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">Following the large-scale delays and cancellations reported by M/s IndiGo during the period from 3rd to 5th December 2025&mdash;resulting in the cancellation of 2,507 flights and delays</span> of<span style="color:black"> 1,852 flights</span> <span style="color:black">and causing inconvenience to over three lakh passengers stranded at various airports, on the directions of MoCA, a four-member Committee was constituted by DGCA to undertake a comprehensive review and assessment of the circumstances leading to the operational disruptions of M/s IndiGo.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Committee conducted a detailed inquiry and took statements of the relevant stakeholders and thoroughly studied the network planning, rostering and software&nbsp; being deployed by Indigo for the same.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The key findings of the Inquiry Committee were that</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">the primary causes for the disruption were over-optimisation of operations, inadequate regulatory preparedness along with deficiencies in system software support and shortcomings in management structure and operational control on the part of M/s IndiGo.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Committee observed that the airline&rsquo;s management failed to adequately identify planning deficiencies, maintain sufficient operational buffer, and effectively implement the revised Flight Duty Time Limitation (FDTL) provisions. These lapses resulted in widespread flight delays and large-scale cancellations, causing inconvenience to passengers.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Inquiry further noted an overriding focus on maximising utilisation of crew, aircraft, and network resources, which significantly reduced roster buffer margins. Crew rosters were designed to maximise duty periods, with increased reliance on dead-heading, tail swaps, extended duty patterns, and minimal recovery margins. This approach compromised roster integrity and adversely impacted operational resilience. The inquiry also included within its purview long term reform measures addressing systemic issues so that such incidents do not occur in the future and passengers are not put to any inconvenience.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The findings underscore the need for balanced operational planning, robust regulatory preparedness, and effective management oversight to ensure sustainable operations and passenger safety and convenience.</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><span style="color:black">The Committee&rsquo;s findings and recommendations were forwarded to MoCA. After due deliberations, DGCA has </span>undertaken the <span style="color:black">following enforcement actions:</span></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong><span style="color:black">Action against officials of Interglobe Aviation: </span></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong><span style="color:black">Caution to the CEO</span></strong><span style="color:black"> for inadequate overall oversight of flight operations and crisis management, <strong>Warning to the Accountable Manager</strong></span><strong> (<span style="color:black">COO)</span></strong><span style="color:black"> for failure to assess the impact of Winter Schedule 2025 and the revised FDTL CAR leading to widespread disruptions and <strong>Warning to the Senior Vice President (OCC)</strong> with directions to relieve him of current operational responsibilities and not</span> to <span style="color:black">assign any accountable position, for failure in systemic planning and timely implementation of revised FDTL provisions. </span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Additionally, <strong>Warnings have also been issued to Deputy Head&ndash;Flight Operations, AVP&ndash;Crew Resource Planning, and Director&ndash;Flight Operations</strong> for operational, supervisory, manpower planning, and roster management lapses. Further, M/s IndiGo has been directed to take appropriate action against any other personnel identified through its internal inquiry and submit a compliance report to DGCA.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition to individual enforcement actions, one time <strong>financial penalty is imposed on M/s Indigo </strong>Airlines for non-compliance with directions issued under Rule 133A of the Aircraft Rules, 1937, attracting penalties under the applicable statutory provisions as per following details:</span></span></p>
+
+<table align="center" border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="Table" style="border-collapse:collapse">
+	<thead>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Sl. No.</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR Reference</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Nature of Non-Compliance</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Penalty Prescribed</span></span></p>
+			</td>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">1</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 7/J/III (FDTL CAR)</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Failure to establish and effectively implement a scheme for compliance with limits of Flight Time, Flight Duty Period, Duty Period and Rest Periods; inadequate buffer margins in roster planning</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 7/J/III</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Failure to strike balance between commercial imperatives and crew members&rsquo; ability to work effectively</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">3</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 8/O/VII &ndash; Part A (General)</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Non-compliance with instructions outlining responsibilities of operations personnel pertaining to the conduct of flight operations</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">4</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 8/O/II &ndash; Para 3.1.4</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Improper delegation and exercise of operational control responsibilities contrary to approved methods</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">5</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 3/C/II &ndash; Annexure III, Para 1</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Failure of accountable management to ensure overall functioning, financing, and conduct of operations to DGCA standards</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">6</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">CAR 3/C/II &ndash; Annexure III, Para 2.4</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Post holders failed to discharge duties with adequate understanding of aviation safety standards, CARs, and operational manuals</span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">₹30,00,000</span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">In addition for </span><strong style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">continued non-compliance</strong><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> with the provisions of CAR 7/J/III (Revised FDTL CAR) Para 3.11 and Para 6.1.4) for a period of 68 days, i.e., from 05 December 2025 to 10 February 2026 (both days inclusive).</span></p>
+
+<p style="margin-left:0cm; margin-right:0cm"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Daily Penalty: ₹30,00,000<br />
+Total Days of Non-Compliance: 68 days<br />
+Total Penalty for Continued Non-Compliance:<br />
+68 &times; ₹30,00,000 = ₹20,40,00,000/-<br />
+(Rupees Twenty Crore Forty Lakh Only)</span></span></p>
+
+<table align="center" border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="Table" style="border-collapse:collapse">
+	<thead>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>Component</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; Amount</strong></span></span></p>
+			</td>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>One-time systemic penalties</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; ₹1.80 crore</strong></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>Continued non-compliance penalty</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; ₹20.40 crore</strong></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>Total Penalty Imposed</strong></span></span></p>
+			</td>
+			<td>
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>&nbsp;&nbsp;&nbsp;&nbsp; ₹22.20 crore</strong></span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>(Rupees Twenty-Two Crore Twenty Lakh Only)</strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition to the above, Indigo has been ordered to pledge a bank guarantee of ₹ 50 crore in favour of DGCA, to ensure compliance with the directives and long term systemic correction. The <strong>Bank Guarantee&ndash;linked reform framework of ₹50 crore titled the</strong> <strong>IndiGo Systemic Reform Assurance Scheme (ISRAS)</strong> for IndiGo, under which phased release of the Bank Guarantee is strictly tied to DGCA-verified implementation of reforms across four pillars&mdash;leadership and governance (₹10 crore upon certification within 3 months), manpower planning, rostering and fatigue-risk management (₹15 crore linked to initial and sustained compliance over 6 months), digital systems and operational resilience (₹15 crore upon acceptance of upgrades and safeguards within 9 months), and board-level oversight with sustained compliance (₹10 crore after six months of continued adherence over a 9&ndash;15 month period). Release of the bank guarantee will be contingent upon independent verification and certification by DGCA at each stage. This has been undertaken to ensure that systemic reforms being undertaken are closely monitored by MoCA and DGCA in coordination with senior management of Indigo in the interest of&nbsp; aviation ecosystem improvement.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><a name="_heading=h.s8ht6l8rbg74"></a>DGCA also recognizes that the turnaround achieved by M/s IndiGo was notably swift, and the airline was able to restore its operations to normal levels within a very short period of time. DGCA also recognises that apart from ensuring timely refunds and CAR compensation to the affected passengers, on the directions of MoCA Indigo has additionally extended a &lsquo;Gesture of Care&rsquo; (GoC) voucher of&nbsp; ₹10,000 having a validity of 12 months for flights that were cancelled or delayed by more than 3 hours from 3<sup>rd</sup> to 5<sup>th</sup> December 2025.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Further, on the directions of MoCA, an internal inquiry is being undertaken to identify and implement systemic improvements within the DGCA. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">DGCA reiterates that safety and regulatory compliance remains paramount, and that all enforcement actions are directed towards strengthening systemic resilience and ensuring sustained operational safety in civil aviation, ensuring that the legitimate interests and well-being of pilots, crew and other operational personnel are duly safeguarded.</span></span></p>
+
+<p style="text-align:center">***</p>
+
+<p style="text-align:justify"><strong>Divyanshu Kumar</strong></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 2215709)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709&text=Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709&title=Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709&text=Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2215709&title=Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>Following the large-scale delays and cancellations reported by M/s IndiGo during the period from 3rd to 5th December 2025&amp;mdash;resulting in the cancellation of 2,507 flights and delays&lt;/span> of&lt;span style=&quot;color:black&quot;> 1,852 flights&lt;/span> &lt;span style=&quot;color:black&quot;>and causing inconvenience to over three lakh passengers stranded at various airports, on the directions of MoCA, a four-member Committee was constituted by DGCA to undertake a comprehensive review and assessment of the circumstances leading to the operational disruptions of M/s IndiGo.&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>The Committee conducted a detailed inquiry and took statements of the relevant stakeholders and thoroughly studied the network planning, rostering and software&amp;nbsp; being deployed by Indigo for the same.&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>The key findings of the Inquiry Committee were that&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>the primary causes for the disruption were over-optimisation of operations, inadequate regulatory preparedness along with deficiencies in system software support and shortcomings in management structure and operational control on the part of M/s IndiGo.&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>The Committee observed that the airline&amp;rsquo;s management failed to adequately identify planning deficiencies, maintain sufficient operational buffer, and effectively implement the revised Flight Duty Time Limitation (FDTL) provisions. These lapses resulted in widespread flight delays and large-scale cancellations, causing inconvenience to passengers.&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>The Inquiry further noted an overriding focus on maximising utilisation of crew, aircraft, and network resources, which significantly reduced roster buffer margins. Crew rosters were designed to maximise duty periods, with increased reliance on dead-heading, tail swaps, extended duty patterns, and minimal recovery margins. This approach compromised roster integrity and adversely impacted operational resilience. The inquiry also included within its purview long term reform measures addressing systemic issues so that such incidents do not occur in the future and passengers are not put to any inconvenience.&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>The findings underscore the need for balanced operational planning, robust regulatory preparedness, and effective management oversight to ensure sustainable operations and passenger safety and convenience.&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:black&quot;>The Committee&amp;rsquo;s findings and recommendations were forwarded to MoCA. After due deliberations, DGCA has &lt;/span>undertaken the &lt;span style=&quot;color:black&quot;>following enforcement actions:&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>&lt;span style=&quot;color:black&quot;>Action against officials of Interglobe Aviation: &lt;/span>&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>&lt;span style=&quot;color:black&quot;>Caution to the CEO&lt;/span>&lt;/strong>&lt;span style=&quot;color:black&quot;> for inadequate overall oversight of flight operations and crisis management, &lt;strong>Warning to the Accountable Manager&lt;/strong>&lt;/span>&lt;strong> (&lt;span style=&quot;color:black&quot;>COO)&lt;/span>&lt;/strong>&lt;span style=&quot;color:black&quot;> for failure to assess the impact of Winter Schedule 2025 and the revised FDTL CAR leading to widespread disruptions and &lt;strong>Warning to the Senior Vice President (OCC)&lt;/strong> with directions to relieve him of current operational responsibilities and not&lt;/span> to &lt;span style=&quot;color:black&quot;>assign any accountable position, for failure in systemic planning and timely implementation of revised FDTL provisions. &lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Additionally, &lt;strong>Warnings have also been issued to Deputy Head&amp;ndash;Flight Operations, AVP&amp;ndash;Crew Resource Planning, and Director&amp;ndash;Flight Operations&lt;/strong> for operational, supervisory, manpower planning, and roster management lapses. Further, M/s IndiGo has been directed to take appropriate action against any other personnel identified through its internal inquiry and submit a compliance report to DGCA.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In addition to individual enforcement actions, one time &lt;strong>financial penalty is imposed on M/s Indigo &lt;/strong>Airlines for non-compliance with directions issued under Rule 133A of the Aircraft Rules, 1937, attracting penalties under the applicable statutory provisions as per following details:&lt;/span>&lt;/span>&lt;/p>
+
+&lt;table align=&quot;center&quot; border=&quot;1&quot; bordercolor=&quot;#ccc&quot; cellpadding=&quot;5&quot; cellspacing=&quot;0&quot; class=&quot;Table&quot; style=&quot;border-collapse:collapse&quot;>
+	&lt;thead>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Sl. No.&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR Reference&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Nature of Non-Compliance&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Penalty Prescribed&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/thead>
+	&lt;tbody>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>1&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR 7/J/III (FDTL CAR)&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Failure to establish and effectively implement a scheme for compliance with limits of Flight Time, Flight Duty Period, Duty Period and Rest Periods; inadequate buffer margins in roster planning&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>₹30,00,000&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR 7/J/III&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Failure to strike balance between commercial imperatives and crew members&amp;rsquo; ability to work effectively&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>₹30,00,000&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>3&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR 8/O/VII &amp;ndash; Part A (General)&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Non-compliance with instructions outlining responsibilities of operations personnel pertaining to the conduct of flight operations&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>₹30,00,000&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>4&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR 8/O/II &amp;ndash; Para 3.1.4&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Improper delegation and exercise of operational control responsibilities contrary to approved methods&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>₹30,00,000&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>5&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR 3/C/II &amp;ndash; Annexure III, Para 1&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Failure of accountable management to ensure overall functioning, financing, and conduct of operations to DGCA standards&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>₹30,00,000&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>6&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>CAR 3/C/II &amp;ndash; Annexure III, Para 2.4&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Post holders failed to discharge duties with adequate understanding of aviation safety standards, CARs, and operational manuals&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>₹30,00,000&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/tbody>
+&lt;/table>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>In addition for &lt;/span>&lt;strong style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>continued non-compliance&lt;/strong>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;> with the provisions of CAR 7/J/III (Revised FDTL CAR) Para 3.11 and Para 6.1.4) for a period of 68 days, i.e., from 05 December 2025 to 10 February 2026 (both days inclusive).&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Daily Penalty: ₹30,00,000&lt;br />
+Total Days of Non-Compliance: 68 days&lt;br />
+Total Penalty for Continued Non-Compliance:&lt;br />
+68 &amp;times; ₹30,00,000 = ₹20,40,00,000/-&lt;br />
+(Rupees Twenty Crore Forty Lakh Only)&lt;/span>&lt;/span>&lt;/p>
+
+&lt;table align=&quot;center&quot; border=&quot;1&quot; bordercolor=&quot;#ccc&quot; cellpadding=&quot;5&quot; cellspacing=&quot;0&quot; class=&quot;Table&quot; style=&quot;border-collapse:collapse&quot;>
+	&lt;thead>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>Component&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Amount&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/thead>
+	&lt;tbody>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>One-time systemic penalties&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; ₹1.80 crore&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>Continued non-compliance penalty&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; ₹20.40 crore&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>Total Penalty Imposed&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; ₹22.20 crore&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/tbody>
+&lt;/table>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>(Rupees Twenty-Two Crore Twenty Lakh Only)&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In addition to the above, Indigo has been ordered to pledge a bank guarantee of ₹ 50 crore in favour of DGCA, to ensure compliance with the directives and long term systemic correction. The &lt;strong>Bank Guarantee&amp;ndash;linked reform framework of ₹50 crore titled the&lt;/strong> &lt;strong>IndiGo Systemic Reform Assurance Scheme (ISRAS)&lt;/strong> for IndiGo, under which phased release of the Bank Guarantee is strictly tied to DGCA-verified implementation of reforms across four pillars&amp;mdash;leadership and governance (₹10 crore upon certification within 3 months), manpower planning, rostering and fatigue-risk management (₹15 crore linked to initial and sustained compliance over 6 months), digital systems and operational resilience (₹15 crore upon acceptance of upgrades and safeguards within 9 months), and board-level oversight with sustained compliance (₹10 crore after six months of continued adherence over a 9&amp;ndash;15 month period). Release of the bank guarantee will be contingent upon independent verification and certification by DGCA at each stage. This has been undertaken to ensure that systemic reforms being undertaken are closely monitored by MoCA and DGCA in coordination with senior management of Indigo in the interest of&amp;nbsp; aviation ecosystem improvement.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;a name=&quot;_heading=h.s8ht6l8rbg74&quot;>&lt;/a>DGCA also recognizes that the turnaround achieved by M/s IndiGo was notably swift, and the airline was able to restore its operations to normal levels within a very short period of time. DGCA also recognises that apart from ensuring timely refunds and CAR compensation to the affected passengers, on the directions of MoCA Indigo has additionally extended a &amp;lsquo;Gesture of Care&amp;rsquo; (GoC) voucher of&amp;nbsp; ₹10,000 having a validity of 12 months for flights that were cancelled or delayed by more than 3 hours from 3rd to 5th December 2025.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Further, on the directions of MoCA, an internal inquiry is being undertaken to identify and implement systemic improvements within the DGCA. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>DGCA reiterates that safety and regulatory compliance remains paramount, and that all enforcement actions are directed towards strengthening systemic resilience and ensuring sustained operational safety in civil aviation, ensuring that the legitimate interests and well-being of pilots, crew and other operational personnel are duly safeguarded.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>***&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;strong>Divyanshu Kumar&lt;/strong>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="0EMovvBgURoC2eIxs2r-ma1TcpyOawaBBn74VmgrmUFlaHeD3hP7LJXFExXdX75kPg3mQh-RuKI_eBGRT2RcrOXMaRmqCiwTGuwXRtIFOd7u_gkcq5n4Rw=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

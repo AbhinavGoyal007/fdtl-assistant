@@ -1,0 +1,430 @@
+[
+  {
+    "id": "weekly-rest",
+    "kind": "simple",
+    "question": "How much weekly rest must a pilot get?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: minimum weekly rest of continuous 48 hours including two local nights": [
+        "car-7j3-2024-rev2:43"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 2,
+    "fused_rank": 1,
+    "rerank_rank": 8,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "weekly-rest-60",
+    "kind": "simple",
+    "question": "When does a pilot's weekly rest go up to 60 hours?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: weekly rest shall be increased to 60 hours": [
+        "car-7j3-2024-rev2:44"
+      ]
+    },
+    "keyword_rank": 3,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "night-duty-definition",
+    "kind": "simple",
+    "question": "What counts as night duty?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: encroaching upon any portion of the time period between 0000 hrs and 0600 hrs": [
+        "car-7j3-2024-rev2:13"
+      ]
+    },
+    "keyword_rank": 20,
+    "vector_rank": 4,
+    "fused_rank": 9,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "night-landings",
+    "kind": "table",
+    "question": "How many landings can a pilot make in a flight duty that encroaches on night duty?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: For operations encroaching night duty": [
+        "car-7j3-2024-rev2:33",
+        "car-7j3-2024-rev2:34"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 3,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "fdp-six-landings",
+    "kind": "table",
+    "question": "What is the maximum flight duty period for a two-pilot crew doing six landings?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: 6.1.1 8 hrs 11.30 5": [
+        "car-7j3-2024-rev2:33"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "augmented-isolated-seat",
+    "kind": "table",
+    "question": "What is the maximum flight duty period for a three-pilot crew when the rest facility is an isolated rest seat?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: 12 hrs 16 hrs 15 hrs 14 hrs 2": [
+        "car-7j3-2024-rev2:35"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 2,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "cumulative-7-days",
+    "kind": "table",
+    "question": "What is the most a pilot can fly in 7 consecutive days?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: In 7 consecutive days 35 60": [
+        "car-7j3-2024-rev2:38"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "consecutive-nights",
+    "kind": "simple",
+    "question": "How many nights in a row can a pilot be rostered for duty between midnight and 6 am?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: for more than two consecutive nights except once within a period of 168 hours": [
+        "car-7j3-2024-rev2:49"
+      ]
+    },
+    "keyword_rank": 6,
+    "vector_rank": 2,
+    "fused_rank": 4,
+    "rerank_rank": 4,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "rest-before-flight",
+    "kind": "simple",
+    "question": "What is the minimum rest before a flight duty period?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: At least as long as the preceding duty period": [
+        "car-7j3-2024-rev2:40"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "split-duty-4h",
+    "kind": "table",
+    "question": "If a pilot gets a 4-hour break in the middle of a duty, how much can the flight duty period be extended?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: A period equal to half the": [
+        "car-7j3-2024-rev2:39"
+      ]
+    },
+    "keyword_rank": 5,
+    "vector_rank": 1,
+    "fused_rank": 3,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "return-time-zones",
+    "kind": "table",
+    "question": "How much rest must a pilot get after returning to home base from a trip that crossed 8 time zones?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: More than 7 72 3": [
+        "car-7j3-2024-rev2:44"
+      ]
+    },
+    "keyword_rank": 2,
+    "vector_rank": 1,
+    "fused_rank": 2,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "records-kept",
+    "kind": "simple",
+    "question": "How long must airlines keep records of pilots' duty and rest?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: Records shall be kept for 18 months": [
+        "car-7j3-2024-rev2:59"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "unforeseen-extension",
+    "kind": "simple",
+    "question": "By how much can the flight duty period be extended because of unforeseen operational circumstances?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: FDP by maximum of 02 hours": [
+        "car-7j3-2024-rev2:58"
+      ]
+    },
+    "keyword_rank": 3,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "deadline-jan-2024",
+    "kind": "version",
+    "question": "By what date did airlines have to move from the 2019 rules to the new rules?",
+    "as_of": "2024-02-15",
+    "evidence": {
+      "car-7j3-2024-rev1: or 01 June 2024 whichever is earlier": [
+        "car-7j3-2024-rev1:4"
+      ]
+    },
+    "keyword_rank": 4,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 3,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "deadline-after-rev2",
+    "kind": "version",
+    "question": "Is there still a fixed date by which airlines must move from the 2019 rules to the new rules?",
+    "as_of": "2024-04-15",
+    "evidence": {
+      "car-7j3-2024-rev2: till approval of their respective scheme in compliance with this CAR": [
+        "car-7j3-2024-rev2:4"
+      ]
+    },
+    "keyword_rank": 4,
+    "vector_rank": 2,
+    "fused_rank": 2,
+    "rerank_rank": 4,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "cabin-crew-out-of-scope",
+    "kind": "negative",
+    "question": "What are the flight duty limits for cabin crew?",
+    "as_of": "2026-12-14",
+    "evidence": {},
+    "keyword_rank": null,
+    "vector_rank": null,
+    "fused_rank": null,
+    "rerank_rank": null,
+    "sent": false,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "implemented-june-2024",
+    "kind": "version",
+    "question": "Were the new pilot duty norms implemented from 1 June 2024?",
+    "as_of": "2024-08-01",
+    "evidence": {
+      "ls-au485-2024-07-25: till approval of their respective scheme in compliance with the aforesaid Revision 2": [
+        "ls-au485-2024-07-25:0"
+      ],
+      "car-7j3-2024-rev2: till approval of their respective scheme in compliance with this CAR": [
+        "car-7j3-2024-rev2:4"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "implemented-in-phases",
+    "kind": "event",
+    "question": "Were the revised FDTL rules brought in all at once?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "pib-2199130-2025-12-04: implemented in phases as per Hon’ble Court directions": [
+        "pib-2199130-2025-12-04:0"
+      ]
+    },
+    "keyword_rank": 5,
+    "vector_rank": 22,
+    "fused_rank": 14,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "abeyance-today",
+    "kind": "event",
+    "question": "Are the DGCA's FDTL orders still in abeyance?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "newsonair-2026-02-11: required to fully comply with the approved regulatory framework": [
+        "newsonair-2026-02-11:0"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "indigo-exempt-today",
+    "kind": "event",
+    "question": "Is IndiGo still exempt from the night duty rules?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "newsonair-2026-02-11: exemptions granted to IndiGo Airlines from certain Flight Duty Time Limitation (FDTL) provisions have concluded": [
+        "newsonair-2026-02-11:0"
+      ]
+    },
+    "keyword_rank": 4,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "indigo-paras-not-followed",
+    "kind": "event",
+    "question": "Which FDTL paragraphs did IndiGo not comply with after the December 2025 disruption, and for how long?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "pib-2215709-2026-01-17: Para 3.11 and Para 6.1.4) for a period of 68 days": [
+        "pib-2215709-2026-01-17:3"
+      ]
+    },
+    "keyword_rank": 15,
+    "vector_rank": 5,
+    "fused_rank": 7,
+    "rerank_rank": 6,
+    "sent": true,
+    "first_failure": null,
+    "passed": true
+  },
+  {
+    "id": "indigo-penalty",
+    "kind": "event",
+    "question": "What total penalty did DGCA impose on IndiGo over the December 2025 disruption?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "pib-2215709-2026-01-17: Total Penalty Imposed": [
+        "pib-2215709-2026-01-17:3"
+      ]
+    },
+    "keyword_rank": 4,
+    "vector_rank": 8,
+    "fused_rank": 7,
+    "rerank_rank": 11,
+    "sent": false,
+    "first_failure": "rerank",
+    "passed": false
+  },
+  {
+    "id": "night-rules-dec-2025",
+    "kind": "version",
+    "question": "Did IndiGo have to follow the night duty limits on 20 December 2025?",
+    "as_of": "2025-12-20",
+    "evidence": {
+      "pib-2215709-2026-01-17: from 05 December 2025 to 10 February 2026": [
+        "pib-2215709-2026-01-17:3"
+      ]
+    },
+    "keyword_rank": null,
+    "vector_rank": null,
+    "fused_rank": null,
+    "rerank_rank": null,
+    "sent": false,
+    "first_failure": "retrieval",
+    "passed": false
+  },
+  {
+    "id": "rules-2019-not-in-library",
+    "kind": "negative",
+    "question": "How much weekly rest did the 2019 version of the rules require?",
+    "as_of": "all versions",
+    "evidence": {},
+    "keyword_rank": null,
+    "vector_rank": null,
+    "fused_rank": null,
+    "rerank_rank": null,
+    "sent": false,
+    "first_failure": null,
+    "passed": true
+  }
+]

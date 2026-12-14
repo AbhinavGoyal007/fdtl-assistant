@@ -1,0 +1,205 @@
+# Labelled questions. Evidence is named by document id and a phrase from the source text, so the
+# labels survive re-chunking. as_of: "today" (default), "all" (every version), or a date.
+# answer_must / answer_must_not are case-insensitive regular expressions checked against the answer.
+
+- id: weekly-rest
+  question: How much weekly rest must a pilot get?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: minimum weekly rest of continuous 48 hours including two local nights
+  answer_must: ["48"]
+  answer_must_not: ["36 hours"]
+
+- id: weekly-rest-60
+  question: When does a pilot's weekly rest go up to 60 hours?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: weekly rest shall be increased to 60 hours
+  answer_must: ["60", "(more than|over) (3|three)"]
+
+- id: night-duty-definition
+  question: What counts as night duty?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: encroaching upon any portion of the time period between 0000 hrs and 0600 hrs
+  answer_must: ["0000|midnight|00:00", "0600|6 ?am|06:00"]
+
+- id: night-landings
+  question: How many landings can a pilot make in a flight duty that encroaches on night duty?
+  kind: table
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: For operations encroaching night duty
+  answer_must: ["\\b(2|two)\\b"]
+  answer_must_not: ["\\bsix\\b", "\\b6 landings"]
+
+- id: fdp-six-landings
+  question: What is the maximum flight duty period for a two-pilot crew doing six landings?
+  kind: table
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: "6.1.1 8 hrs 11.30 5"
+  answer_must: ["11(:00| hours|:00 hours)"]
+
+- id: augmented-isolated-seat
+  question: What is the maximum flight duty period for a three-pilot crew when the rest facility is an isolated rest seat?
+  kind: table
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: "12 hrs 16 hrs 15 hrs 14 hrs 2"
+  answer_must: ["\\b15 ?(hrs|hours)"]
+  answer_must_not: ["\\b16 ?(hrs|hours) .*isolated"]
+
+- id: cumulative-7-days
+  question: What is the most a pilot can fly in 7 consecutive days?
+  kind: table
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: In 7 consecutive days 35 60
+  answer_must: ["\\b35\\b"]
+
+- id: consecutive-nights
+  question: How many nights in a row can a pilot be rostered for duty between midnight and 6 am?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: for more than two consecutive nights except once within a period of 168 hours
+  answer_must: ["\\b(two|2)\\b"]
+
+- id: rest-before-flight
+  question: What is the minimum rest before a flight duty period?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: At least as long as the preceding duty period
+  answer_must: ["12 hours", "preceding duty"]
+
+- id: split-duty-4h
+  question: If a pilot gets a 4-hour break in the middle of a duty, how much can the flight duty period be extended?
+  kind: table
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: A period equal to half the
+  answer_must: ["half|2 hours|two hours"]
+
+- id: return-time-zones
+  question: How much rest must a pilot get after returning to home base from a trip that crossed 8 time zones?
+  kind: table
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: More than 7 72 3
+  answer_must: ["72", "(3|three) local nights"]
+
+- id: records-kept
+  question: How long must airlines keep records of pilots' duty and rest?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: Records shall be kept for 18 months
+  answer_must: ["18 months"]
+
+- id: unforeseen-extension
+  question: By how much can the flight duty period be extended because of unforeseen operational circumstances?
+  kind: simple
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: FDP by maximum of 02 hours
+  answer_must: ["(2|two|02) hours"]
+
+- id: deadline-jan-2024
+  question: By what date did airlines have to move from the 2019 rules to the new rules?
+  as_of: 2024-02-15
+  kind: version
+  evidence:
+    - doc: car-7j3-2024-rev1
+      contains: or 01 June 2024 whichever is earlier
+  answer_must: ["1 June 2024|01 June 2024|June 1, 2024"]
+
+- id: deadline-after-rev2
+  question: Is there still a fixed date by which airlines must move from the 2019 rules to the new rules?
+  as_of: 2024-04-15
+  kind: version
+  evidence:
+    - doc: car-7j3-2024-rev2
+      contains: till approval of their respective scheme in compliance with this CAR
+  answer_must: ["approv"]
+  answer_must_not: ["must .*by 1 June 2024"]
+
+- id: cabin-crew-out-of-scope
+  question: What are the flight duty limits for cabin crew?
+  kind: negative
+  evidence: []
+  answer_must: ["(don't|do not|does not|doesn't|not) (answer|cover|contain|include|apply)|only (to|for) flight crew|flight crew"]
+  answer_must_not: []
+
+- id: implemented-june-2024
+  question: Were the new pilot duty norms implemented from 1 June 2024?
+  as_of: 2024-08-01
+  kind: version
+  evidence:
+    - doc: ls-au485-2024-07-25
+      contains: till approval of their respective scheme in compliance with the aforesaid Revision 2
+    - doc: car-7j3-2024-rev2
+      contains: till approval of their respective scheme in compliance with this CAR
+  answer_must: ["approv"]
+
+- id: implemented-in-phases
+  question: Were the revised FDTL rules brought in all at once?
+  kind: event
+  evidence:
+    - doc: pib-2199130-2025-12-04
+      contains: implemented in phases as per Hon’ble Court directions
+  answer_must: ["phase"]
+
+- id: abeyance-today
+  question: Are the DGCA's FDTL orders still in abeyance?
+  kind: event
+  evidence:
+    - doc: newsonair-2026-02-11
+      contains: required to fully comply with the approved regulatory framework
+  answer_must: ["(concluded|ended|fully comply|no longer)"]
+  answer_must_not: ["^yes", "remain in abeyance"]
+
+- id: indigo-exempt-today
+  question: Is IndiGo still exempt from the night duty rules?
+  kind: event
+  evidence:
+    - doc: newsonair-2026-02-11
+      contains: exemptions granted to IndiGo Airlines from certain Flight Duty Time Limitation (FDTL) provisions have concluded
+  answer_must: ["(concluded|ended|no longer|not exempt)"]
+  answer_must_not: ["still exempt"]
+
+- id: indigo-paras-not-followed
+  question: Which FDTL paragraphs did IndiGo not comply with after the December 2025 disruption, and for how long?
+  kind: event
+  evidence:
+    - doc: pib-2215709-2026-01-17
+      contains: Para 3.11 and Para 6.1.4) for a period of 68 days
+  answer_must: ["3\\.11", "6\\.1\\.4", "68 days|10 February 2026"]
+
+- id: indigo-penalty
+  question: What total penalty did DGCA impose on IndiGo over the December 2025 disruption?
+  kind: event
+  evidence:
+    - doc: pib-2215709-2026-01-17
+      contains: Total Penalty Imposed
+  answer_must: ["22\\.2"]
+
+- id: night-rules-dec-2025
+  question: Did IndiGo have to follow the night duty limits on 20 December 2025?
+  as_of: 2025-12-20
+  kind: version
+  evidence:
+    - doc: pib-2215709-2026-01-17
+      contains: from 05 December 2025 to 10 February 2026
+  answer_must: ["(exempt|not comply|did not|didn't|abeyance)"]
+
+- id: rules-2019-not-in-library
+  question: How much weekly rest did the 2019 version of the rules require?
+  as_of: all
+  kind: negative
+  evidence: []
+  answer_must: ["(don't|do not|does not|doesn't|not) (have|include|contain|answer|cover|state)|not in the|no (copy|text)"]
