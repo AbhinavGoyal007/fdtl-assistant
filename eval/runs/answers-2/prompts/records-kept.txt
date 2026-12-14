@@ -1,0 +1,72 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- A statement issued after the date asked about can still report what applied on that date (for example, a later finding that a rule was not followed during a period). Use it for that period only.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 17–17.2 | p. 16 | page last revised: Rev 1 dated 8th JAN 2024">
+[1.1] 17. MAINTENANCE OF RECORDS AND MONITORING SYSTEM 17.1 Records Records shall be kept for 18 months of the duties performed and the rest periods provided so as to facilitate inspection by the operator’s authorized personnel and surveillance/audit by DGCA officers.
+[1.2] The records may be made available to flight crew on request. 17.2 The Operator should ensure that these records include for each flight crew member, at least:
+[1.3] i) Start, duration and end of each flight duty period.
+[1.4] ii) Start, duration and end of each duty period.
+[1.5] iii) Rest periods.
+[1.6] iv) Flight time.
+[1.7] v) Cumulative flight time as per Para 8 of this CAR. Note: For record purposes, the pre-flight report time shall count both as duty and as flight duty, and the post-flight allowance shall count as duty.
+</search_result>
+
+<search_result index="2" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 10.2–10.3.2 | p. 11 | page last revised: Rev 1 dated 8th JAN 2024">
+[2.1] 10.2 For all other duties, apart from Flight Duty/ Mixed Duty, a minimum rest period of 10 hours shall be given. Operators to define the same in their FDTL Scheme. 10.3 Rest Period After Standby 10.3.1 When any period of standby finishes, 12 hrs rest shall be given.
+[2.2] 10.3.2 When standby culminates in to a duty, then the rest period shall be decided based on total period of duty i.e. the duty plus the percentage of standby counted for duty.
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 17.5–17.7 | p. 16 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 17.5 In addition, DGCA may require submission of copies and analysis of records in the manner deemed fit. 17.6 Operator shall ensure that the Flight crew members shall maintain a personal record of their daily flight time, duty period, flight duty period and rest periods.
+[3.2] 17.7 Above maybe achieved through a fool proof, transparent, computerized system. The operator shall evolve a system so that only designated officers of the operator have access to the system.
+[3.3] Further, the system shall have a provision of audit trail so that any change made in the data may be tracked down to its source.
+</search_result>
+
+<search_result index="4" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 10.6.1–10.7 | p. 12 | page last revised: Rev 1 dated 8th JAN 2024">
+[4.1] 10.6.1 The weekly rest shall be increased to 60 hours including 2 local nights in the event that the crew undertakes more than 3 duties wherein the flight duty period encroaches in to the Night Duty period, in the preceding 168 hrs. period.
+[4.2] 10.7 Rest After Return to Home Base Operator shall ensure that effects on flight crew members of time zone differences will be compensated by additional rest.
+[4.3] Minimum rest including local nights shall be given to any flight crew member after return to home base, if the flight crew who has crossed more than the specified time zones wherein the crew has operated flight(s) away from home base according to the Table given below: Time Zone difference Rest (in Hours) Local Nights
+[4.4] More than 3 and up to 7 36 2 More than 7 72 3
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 15.5.1.2–15.5.2 | p. 15 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 15.5.1.2 The in- flight rest plan shall provide for at least one (1) rest period which shall not be less than four (4) hours. 15.5.2 Post ULR Flight Rest Period Flight Crew of the ULR Flight on return to Home Base shall be provided with a period of least 120 hours free of all duties. The rest period shall increase by
+[5.2] 24 hours after 02 consecutive ULR flights. This rest period will include both, ‘the rest on return to base’, as specified at para 10.8 and the ‘weekly rest’ as specified at para 10.6.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 17.3–17.4 | p. 16 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 17.3 The operator shall also keep records of occasions when flight time and duty were extended as per Para 16 of this CAR. 17.4 If discretion was used for similar reasons on more than 20% of occasions when
+[6.2] a particular route or a route pattern is flown, for the seasonal schedule or minimum of 28 Flight Duty Periods, then the operator shall review and change the schedule or the crew scheduling arrangements so as to reduce the frequency at which such events occur.
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 10–10.1 | p. 11 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 10. MINIMUM REST PERIODS 10.1 Rest Period (Before the Flight) The minimum rest, which must be provided before undertaking a flight duty period, shall be:
+[7.2] a) At least as long as the preceding duty period, OR
+[7.3] b) i) 12 hours
+[7.4] ii) 18 hours for crossing more than 3, up to 7 time zones
+[7.5] iii) 36 hours for crossing more than 7 time zones whichever is greater. Note 1: When a crew is positioned within the ‘acclimatized’ zone to operate a flight (not within the purview of Para12), the rest after the positioning and before the flight will be 12 hrs, provided that rest stipulated at Para 10.1
+[7.6] above has been availed prior to the positioning. Note 2: For a Flight Crew operating between 3 to 7 Time Zones, and proceeding to farther Time Zones, the crew shall be provided a minimum rest, at lay over station, as per para 10.1, before proceeding beyond on the next Flight Duty Period.
+[7.7] The Time Zone difference for subsequent flight will be calculated from the place where the crew is acclimatized. Note 3: In case a flight crew returns to duty after leave, the minimum rest period of 10 hrs (from 0000hrs) shall be given. The leaves shall be considered as local days.
+</search_result>
+
+<search_result index="8" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 10.4–10.5 | pp. 11-12 | page last revised: Rev 1 dated 8th JAN 2024">
+[8.1] 10.4 If the preceding duty period, which includes any time spent on positioning, exceeds 18 hours, then the ensuing rest period shall include a local night 10.5 The operator shall include in the ‘Scheme’ the optimum time of transportation after taking into account various factors and on ensuring that the rest period does not get reduced below the minimum rest requirements.
+[8.2] Period of transportation to and from an airport shall neither be counted towards duty time nor rest period. However, if the transportation time is more than 30 minutes, the rest shall increase by twice of time above 30 minutes.
+</search_result>
+
+Answer for the rules as they stood on 14 December 2026.
+
+Question: How long must airlines keep records of pilots' duty and rest?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

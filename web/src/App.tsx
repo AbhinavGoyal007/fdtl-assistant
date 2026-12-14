@@ -1,11 +1,15 @@
 import { useEffect, useMemo, useState } from "react";
 import { ask, AskResponse, Candidate, Citation, DocumentInfo, listDocuments, pageUrl } from "./api";
 
-const EXAMPLES = [
-  "How much weekly rest must a pilot get?",
-  "How many landings are allowed in a duty that runs into the night?",
-  "Is IndiGo still exempt from the night duty rules?",
-  "Were the new pilot duty norms implemented from 1 June 2024?",
+// Questions from the labelled set, with their dates. Without an API key, the server replays the
+// answers saved in the eval runs for exactly these questions and dates.
+const EXAMPLES: { q: string; asOf?: string }[] = [
+  { q: "How much weekly rest must a pilot get?" },
+  { q: "How many landings can a pilot make in a flight duty that encroaches on night duty?" },
+  { q: "Is IndiGo still exempt from the night duty rules?" },
+  { q: "Did IndiGo have to follow the night duty limits on 20 December 2025?", asOf: "2025-12-20" },
+  { q: "By what date did airlines have to move from the 2019 rules to the new rules?", asOf: "2024-02-15" },
+  { q: "Is there still a fixed date by which airlines must move from the 2019 rules to the new rules?", asOf: "2024-04-15" },
 ];
 
 const LIBRARY_NAMES: Record<string, string> = {
@@ -25,7 +29,7 @@ function formatDate(iso: string | null): string {
 }
 
 export default function App() {
-  const [question, setQuestion] = useState(EXAMPLES[0]);
+  const [question, setQuestion] = useState(EXAMPLES[0].q);
   const [mode, setMode] = useState<"date" | "all">("date");
   const [date, setDate] = useState(today());
   const [busy, setBusy] = useState(false);
@@ -39,14 +43,14 @@ export default function App() {
     listDocuments().then(setDocs).catch((e: Error) => setError(e.message));
   }, []);
 
-  async function submit(text = question) {
+  async function submit(text = question, scope: string = mode === "all" ? "all" : date) {
     if (!text.trim()) return;
     setQuestion(text);
     setBusy(true);
     setError(null);
     setTab("answer");
     try {
-      const response = await ask(text, mode === "all" ? "all" : date);
+      const response = await ask(text, scope);
       setResult(response);
       const first = response.answer?.citations[0];
       if (first) open(first);
@@ -99,8 +103,21 @@ export default function App() {
                   <button type="submit" disabled={busy}>{busy ? "Searching…" : "Ask"}</button>
                 </div>
                 <div className="examples">
-                  {EXAMPLES.map((q) => (
-                    <button type="button" key={q} onClick={() => submit(q)} disabled={busy}>{q}</button>
+                  {EXAMPLES.map(({ q, asOf }) => (
+                    <button
+                      type="button"
+                      key={q}
+                      disabled={busy}
+                      onClick={() => {
+                        const scope = asOf ?? today();
+                        setMode("date");
+                        setDate(scope);
+                        submit(q, scope);
+                      }}
+                    >
+                      {q}
+                      {asOf && <span className="chip-date"> · as of {formatDate(asOf)}</span>}
+                    </button>
                   ))}
                 </div>
               </form>
@@ -140,6 +157,7 @@ function Result({ result, onOpen }: { result: AskResponse; onOpen: (c: Citation)
         {result.as_of ? `Rules in force on ${formatDate(result.as_of)}` : "Every version in the library"}
       </div>
       {result.error && <div className="error">{result.error}</div>}
+      {result.note && <div className="note">{result.note}</div>}
       {result.answer && (
         <div className="answer">
           {result.answer.segments.map((seg, i) => (

@@ -195,7 +195,10 @@
   evidence:
     - doc: pib-2215709-2026-01-17
       contains: from 05 December 2025 to 10 February 2026
-  answer_must: ["(exempt|not comply|did not|didn't|abeyance)"]
+  answer_must: ["(exempt|non-?compliance|did not have to|didn't have to)"]
+  # Added after reading run answers-2: the first check passed an answer that said the documents
+  # "do not answer this" because it contained the word "abeyance". A right answer can't say that.
+  answer_must_not: ["do(es)? not answer", "none of them mention"]
 
 - id: rules-2019-not-in-library
   question: How much weekly rest did the 2019 version of the rules require?

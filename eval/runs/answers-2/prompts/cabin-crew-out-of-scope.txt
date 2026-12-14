@@ -1,0 +1,61 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- A statement issued after the date asked about can still report what applied on that date (for example, a later finding that a rule was not followed during a period). Use it for that period only.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 5–5.2 | p. 8 | page last revised: Rev 1 dated 8th JAN 2024">
+[1.1] 5 RESPONSIBILITY OF FLIGHT CREW MEMBER 5.1 No flight crew member may accept an assignment, which shall exceed the prescribed limitation.
+[1.2] 5.2 Flight crew members shall make best use of facilities and opportunities that are available or provided for rest and for the consumption of meals, and shall plan and use rest periods to ensure that they are fully rested.
+</search_result>
+
+<search_result index="2" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7.2–7.2.2 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[2.1] 7.2 AUGMENTATION OF FLIGHT CREW AND INFLIGHT REST 7.2.1 The operator shall ensure that a Rated Captain is always on duty during the in- flight rest of the other Flight crew. 7.2.2 The minimum in-flight rest period shall be a consecutive 90 minutes period for
+[2.2] each crew member and 2 consecutive hours for the flight crew members at control during landing.
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7.2.3 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 7.2.3 In case of augmented flight crew, the operator shall specify the in-flight rest scheme and shall include the division of duty and rest between the flight crew members being relieved.
+</search_result>
+
+<search_result index="4" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7–7.1 | p. 9 | page last revised: Rev 1 dated 8th JAN 2024">
+[4.1] 7 FLIGHT TIME AND FLIGHT DUTY PERIOD LIMITS: AUGMENTED CREW 7.1 The maximum flight time and maximum flight duty period during any 24 hrs are indicated in the following Table. Maximum Flight Duty Period Maximum Max No. of Sub Para Flight Isolated Basic Landings Time Bunk Rest Rest Seat Seat 7.1.1
+[4.2] (3 Crew 12 hrs 16 hrs 15 hrs 14 hrs 2 Operation) 7.1.2 (4 Crew 14 hrs 18 hrs 16 hrs NA 1 Operations) 7.1.3 Above 14 hrs(ULR) 17 hrs 21 hrs NA NA 1 For 4 Crew Operation) Note # 1: For flight operations above the limits specified in Para 7.1.3, specific
+[4.3] approvals to be sought from DGCA on, case-to-case basis for the city pairs and the departure windows of the flights. Note # 2: When the FDP starts in the WOCL, the maximum FDP stated in Para 6.1.3 and Para 7.1 of this CAR shall be reduced by 100% of its encroachment up to a maximum of 2 hours.
+[4.4] When the FDP ends in or fully encompasses the WOCL, the maximum FDP stated in the table shall be reduced by 50% of its encroachment.
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 4.4–4.7 | p. 7 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 4.4 No Operator may schedule any flight crew member for an assignment which shall exceed the prescribed limitation. 4.5 Each Operator shall publish the Flight Crew Roster sufficiently in advance which shall include the weekly rest. 4.6 Every operator shall assign a Home Base to each flight crew member.
+[5.2] 4.7 The operator shall define a Temporary Home Base Policy, if assigning temporary home base to flight crew. The minimum and maximum duration of the temporary home base shall be defined by the Operators in their respective FDTL Scheme. The minimum duration shall be 07 days and the maximum recommended is 28 days.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 6.2 | p. 9 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 6.2 The maximum duty period during any 24 hours shall not be more than one hour beyond maximum allowable Flight Duty Period as stated in Para 6.1 and Para 7. Note 1: Para 6.1.3 shall be applicable for operations encroaching night duty beyond ‘acclimatized’ zone. Note 2:
+[6.2] Para 6.1.4 shall only be applicable for flight operations within the ‘acclimatized’ zone. Note 3: Maximum number of Landings in Para 6.1.4 may be increased to 04 for Cargo Operations only. This shall not be applicable for the flight crew operating passenger flights in the same duty cycle.
+[6.3] The calculative rest period after such cargo operations shall be 24 hours including one local night from arrival of the flight and local night plus 2 hrs.
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 15.3–15.4 | pp. 14-15 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 15.3 Designated flight crew rest facilities shall be provided on board aircraft. These rest facilities shall comprise not less than two independent rest areas with horizontal bunks and shall provide an environment that is conducive to rest/sleep.
+[7.2] 15.4 Each ULR flight is to be operated by no less than four (4) pilots of whom two
+[7.3] (2) must be pilot-in-command qualified for the route. The duty flight crew shall comprise at least two pilots of which one crew member is Pilot-in-Command qualified.
+</search_result>
+
+<search_result index="8" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 1.2 | p. 1 | page last revised: Rev 2 dated 26 MAR 2024">
+[8.1] 1.2 In order to enhance safety of aircraft operations and in exercise of powers conferred under Rule 42A of the Aircraft Rules, 1937, read with Rule 133A of Aircraft Rules, 1937, the following Flight Time, Flight Duty Period, Duty Period and Rest Period Limitations for Flight Crew are issued for information, guidance, and compliance by all concerned.
+</search_result>
+
+Answer for the rules as they stood on 14 December 2026.
+
+Question: What are the flight duty limits for cabin crew?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

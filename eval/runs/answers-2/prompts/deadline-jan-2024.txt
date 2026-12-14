@@ -1,0 +1,70 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- A statement issued after the date asked about can still report what applied on that date (for example, a later finding that a rule was not followed during a period). Use it for that period only.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="DGCA CAR 7-J-III (Rev 1) | Issue III, Rev 1 | issued 08 Jan 2024 | replaced on 26 Mar 2024 by car-7j3-2024-rev2 | para 1.2 | p. 1 | page last revised: Rev 1 dated 8th JAN 2024">
+[1.1] 1.2 In order to enhance safety of aircraft operations and in exercise of powers conferred under Rule 42A of the Aircraft Rules, 1937, read with Rule 133A of Aircraft Rules, 1937, the following Flight Time, Flight Duty Period, Duty Period and Rest Period Limitations for Flight Crew are issued for information, guidance, and compliance by all concerned.
+</search_result>
+
+<search_result index="2" title="Lok Sabha Q485: Pilot duty norms | issued 25 Jul 2024 | statement issued after the date asked about | p. 1">
+[2.1] GOVERNMENT OF INDIA MINISTRY OF CIVIL AVIATION LOK SABHA UNSTARRED QUESTION NO. : 485 (To be answered on the 25th July 2024) PILOT DUTY NORMS 485. SHRI SELVAGANAPATHI T.M. Will the Minister of CIVIL AVIATION be pleased to state:-
+[2.2] (a) whether it is a fact that the Directorate General of Civil Aviation has brought out new pilot duty norms which have been implemented from 1.6.2024 and if so, the details thereof;
+[2.3] (b) whether it is also true that recent pilot deaths has led to the urgency of the implementation of the said norms and if so, the details thereof;
+[2.4] (c) the guidelines prescribed in the new duty norms for the pilots;
+[2.5] (d) whether it is also true that most of the airlines have urged the government to postpone the implementation of the said norms; and
+[2.6] (e) if so, the decision of the DGCA in this regard? ANSWER Minister of State in the Ministry of CIVIL AVIATION (Shri Murlidhar Mohol)
+[2.7] (a) to (e): DGCA has issued Revision 2 to CAR Section 7 Series J Part III Issue III dated 26.03.2024 which contains pilots duty norms. As per para 2.2
+[2.8] of the CAR all operators engaged in scheduled air transport operations may continue to operate in compliance with CAR Section 7 Series J Part III Issue III Revision I dated 24th April,2019 till approval of their respective scheme in compliance with the aforesaid Revision 2 of the CAR.
+[2.9] Rule 39B of the Aircraft Rules, 1937 regarding Medical Standards of flight crew stipulates that no license or rating required for any of the personnel of the aircraft shall be issued or renewed unless the applicant undergoes a
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 1) | Issue III, Rev 1 | issued 08 Jan 2024 | replaced on 26 Mar 2024 by car-7j3-2024-rev2 | para 2–2.2 | p. 2 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 2. APPLICABILITY 2.1 This CAR is applicable to all Operators and flight crew members engaged in Scheduled Air Transport Operations.
+[3.2] 2.2 All operators engaged in scheduled air transport operations may continue to operate in compliance with CAR Section 7 Series J Part III Issue III dated 24th April 2019 till approval of their respective scheme in compliance with this CAR or 01 June 2024 whichever is earlier. No operator / flight crew engaged in such
+[3.3] operations shall operate beyond 01 June 2024 unless the requirements of this CAR are complied with.
+</search_result>
+
+<search_result index="4" title="DGCA CAR 7-J-III (Rev 1) | Issue III, Rev 1 | issued 08 Jan 2024 | replaced on 26 Mar 2024 by car-7j3-2024-rev2 | p. 1 | page last revised: Rev 1 dated 8th JAN 2024">
+[4.1] GOVERNMENT OF INDIA OFFICE OF THE DIRECTOR GENERAL OF CIVIL AVIATION TECHNICAL CENTRE, OPP SAFDURJUNG AIRPORT, NEW DELHI CIVIL AVIATION REQUIREMENT SECTION 7 – FLIGHT CREW STANDARDS TRAINING AND LICENSING SERIES J PART III ISSUE III, Dated 24th APRIL 2019 EFFECTIVE: FORTHWITH File No. DGCA-22024/12/2022-FSD Subject:
+[4.2] Duty Period, Flight Duty Period, Flight Time Limitations and Prescribed Rest Periods – Flight crew Engaged in Scheduled Air Transport Operations.
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 1) | Issue III, Rev 1 | issued 08 Jan 2024 | replaced on 26 Mar 2024 by car-7j3-2024-rev2 | para 17.3–17.4 | p. 16 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 17.3 The operator shall also keep records of occasions when flight time and duty were extended as per Para 16 of this CAR. 17.4 If discretion was used for similar reasons on more than 20% of occasions when
+[5.2] a particular route or a route pattern is flown, for the seasonal schedule or minimum of 28 Flight Duty Periods, then the operator shall review and change the schedule or the crew scheduling arrangements so as to reduce the frequency at which such events occur.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 1) | Issue III, Rev 1 | issued 08 Jan 2024 | replaced on 26 Mar 2024 by car-7j3-2024-rev2 | para 17.8 | p. 17 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 17.8 The operator, through the computerized system shall ensure that the flight crew member is well within the flight time, flight duty period, duty period and rest period requirements before permitting him to operate a flight. Sd/- (Vikram Dev Dutt) Director General of Civil Aviation
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 1) | Issue III, Rev 1 | issued 08 Jan 2024 | replaced on 26 Mar 2024 by car-7j3-2024-rev2 | para 17.5–17.7 | p. 16 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 17.5 In addition, DGCA may require submission of copies and analysis of records in the manner deemed fit. 17.6 Operator shall ensure that the Flight crew members shall maintain a personal record of their daily flight time, duty period, flight duty period and rest periods.
+[7.2] 17.7 Above maybe achieved through a fool proof, transparent, computerized system. The operator shall evolve a system so that only designated officers of the operator have access to the system.
+[7.3] Further, the system shall have a provision of audit trail so that any change made in the data may be tracked down to its source.
+</search_result>
+
+<search_result index="8" title="PIB: IndiGo disruption findings and penalties | issued 17 Jan 2026 | statement issued after the date asked about | p. 1">
+[8.1] Additionally, Warnings have also been issued to Deputy Head–Flight Operations, AVP–Crew Resource Planning, and Director–Flight Operations for operational, supervisory, manpower planning, and roster management lapses.
+[8.2] Further, M/s IndiGo has been directed to take appropriate action against any other personnel identified through its internal inquiry and submit a compliance report to DGCA.
+[8.3] In addition to individual enforcement actions, one time financial penalty is imposed on M/s Indigo Airlines for non-compliance with directions issued under Rule 133A of the Aircraft Rules, 1937, attracting penalties under the applicable statutory provisions as per following details: Sl. No.
+[8.4] CAR Reference Nature of Non-Compliance Penalty Prescribed CAR 7/J/III (FDTL CAR) Failure to establish and effectively implement a scheme for compliance with limits of Flight Time, Flight Duty Period, Duty Period and Rest Periods; inadequate buffer margins in roster planning ₹30,00,000
+[8.5] CAR 7/J/III Failure to strike balance between commercial imperatives and crew members’ ability to work effectively ₹30,00,000 CAR 8/O/VII – Part A (General) Non-compliance with instructions outlining responsibilities of operations personnel pertaining to the conduct of flight operations ₹30,00,000
+[8.6] CAR 8/O/II – Para 3.1.4 Improper delegation and exercise of operational control responsibilities contrary to approved methods ₹30,00,000 CAR 3/C/II – Annexure III, Para 1 Failure of accountable management to ensure overall functioning, financing, and conduct of operations to DGCA standards ₹30,00,000
+</search_result>
+
+Answer for the rules as they stood on 15 February 2024.
+
+Question: By what date did airlines have to move from the 2019 rules to the new rules?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

@@ -113,3 +113,9 @@ main { flex: 1; display: grid; grid-template-columns: minmax(420px, 1fr) minmax(
 .doc:hover { border-color: var(--accent); }
 .doc .small { color: var(--muted); font-size: 13px; }
 .doc .note { font-style: italic; }
+
+.note {
+  margin-top: 10px; background: #eef4fb; color: #2b4a6b; border: 1px solid #cfdeef;
+  border-radius: 8px; padding: 8px 12px; font-size: 13px;
+}
+.chip-date { color: var(--muted); }

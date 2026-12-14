@@ -23,7 +23,7 @@ from pathlib import Path
 import yaml
 
 from . import config, db
-from .answer import Answer, answer
+from .answer import Answer, answer, answer_from_reply, prompt_text
 from .search import SearchResult, search
 from .trace import trace_dict
 
@@ -132,14 +132,55 @@ def score_question(
     return row
 
 
-def run(name: str, with_answers: bool, today: dt.date, only: set[str] | None = None) -> Path:
+class StalePrompt(RuntimeError):
+    """A saved answer was written for different passages than the search returns now."""
+
+
+def load_saved_answer(folder: Path, question_id: str, result: SearchResult, today: dt.date) -> Answer | None:
+    """The answer saved in `<run>/answers/<id>.json`, if it was written for exactly this prompt."""
+    reply_file = folder / "answers" / f"{question_id}.json"
+    if not reply_file.exists():
+        return None
+    prompt_file = folder / "prompts" / f"{question_id}.txt"
+    if not prompt_file.exists() or prompt_file.read_text(encoding="utf-8") != prompt_text(result, today):
+        raise StalePrompt(f"{question_id}: the passages or prompt changed since this answer was written")
+    reply = json.loads(reply_file.read_text(encoding="utf-8"))
+    return answer_from_reply(result, reply, reply.get("model", "unknown"))
+
+
+def run(
+    name: str,
+    with_answers: bool,
+    today: dt.date,
+    only: set[str] | None = None,
+    saved_answers: bool = False,
+) -> Path:
+    """Run the questions. `with_answers` calls the API; `saved_answers` reads replies saved in the run folder.
+
+    Every run writes each question's full prompt to `<run>/prompts/<id>.txt`, so the answer step can be
+    done (or redone) by any Claude session and its JSON reply saved to `<run>/answers/<id>.json`.
+    """
     questions = [q for q in load_questions() if not only or q.id in only]
     folder = RUNS_DIR / name
-    (folder / "traces").mkdir(parents=True, exist_ok=True)
+    for sub_folder in ("traces", "prompts", "answers"):
+        (folder / sub_folder).mkdir(parents=True, exist_ok=True)
+    meta_file = folder / "run.json"
+    if saved_answers and meta_file.exists():
+        today = dt.date.fromisoformat(json.loads(meta_file.read_text())["today"])
+    meta_file.write_text(json.dumps({"today": today.isoformat()}, indent=2))
     rows = []
+    models: set[str] = set()
     for question in questions:
         result = search(question.question, question.as_of_date(today))
-        ans = answer(result, today) if with_answers else None
+        if with_answers:
+            ans = answer(result, today)
+        elif saved_answers:
+            ans = load_saved_answer(folder, question.id, result, today)
+        else:
+            ans = None
+        if ans is not None:
+            models.add(ans.model)
+        (folder / "prompts" / f"{question.id}.txt").write_text(prompt_text(result, today), encoding="utf-8")
         with db.connect() as conn:
             evidence = evidence_passages(conn, question)
         row = score_question(question, result, ans, evidence)
@@ -148,23 +189,27 @@ def run(name: str, with_answers: bool, today: dt.date, only: set[str] | None = N
             json.dumps(trace_dict(result, ans, today), indent=2, ensure_ascii=False), encoding="utf-8"
         )
         mark = "ok " if row["passed"] else (row["first_failure"] or "?")[:10].ljust(10)
+        if ans is not None:
+            row["model"] = ans.model
+            row["bad_cites"] = ans.usage.get("bad_cites", 0)
         print(
             f"{mark:<10} {question.id:<28} kw={row['keyword_rank']} vec={row['vector_rank']} "
             f"rr={row['rerank_rank']} sent={row['sent']}",
             flush=True,
         )
     (folder / "results.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False), encoding="utf-8")
-    (folder / "summary.md").write_text(summary(rows, name, with_answers, today), encoding="utf-8")
+    answered_by = ", ".join(sorted(models)) if models else None
+    (folder / "summary.md").write_text(summary(rows, name, answered_by, today), encoding="utf-8")
     return folder
 
 
-def summary(rows: list[dict], name: str, with_answers: bool, today: dt.date) -> str:
+def summary(rows: list[dict], name: str, answered_by: str | None, today: dt.date) -> str:
     total = len(rows)
     passed = sum(r["passed"] for r in rows)
     lines = [
         f"# Eval run {name}",
         "",
-        f"Date used for 'today': {today.isoformat()}. Answers: {'yes, ' + config.ANSWER_MODEL if with_answers else 'no (retrieval only)'}.",
+        f"Date used for 'today': {today.isoformat()}. Answers: {answered_by or 'no (retrieval only)'}.",
         f"Retrieval settings: {config.CANDIDATES} candidates per search, {config.PASSAGES_TO_MODEL} passages to the model.",
         "",
         f"**Passed {passed} of {total}.**",
@@ -193,3 +238,37 @@ def summary(rows: list[dict], name: str, with_answers: bool, today: dt.date) -> 
             f"{'pass' if r['passed'] else 'lost at ' + r['first_failure']} |"
         )
     return "\n".join(lines) + "\n"
+
+
+def find_saved_answer(question: str, as_of: dt.date | None) -> tuple[Answer, str] | None:
+    """For the web app without an API key: a saved eval answer to this exact question and date.
+
+    Looks through the eval runs, newest first, and returns the first answer whose saved prompt
+    matches what the search returns now (so it is never shown for different passages).
+    """
+    by_text = {q.question.strip().lower(): q for q in load_questions()}
+    q = by_text.get(question.strip().lower())
+    if q is None:
+        return None
+    runs = sorted(
+        (p.parent for p in RUNS_DIR.glob("*/run.json")), key=lambda p: p.stat().st_mtime, reverse=True
+    )
+    for folder in runs:
+        if not (folder / "answers" / f"{q.id}.json").exists():
+            continue
+        run_today = dt.date.fromisoformat(json.loads((folder / "run.json").read_text())["today"])
+        if q.as_of == "today":
+            # "Today" in the run was its own date; the replay shows the answer as of that date.
+            if as_of not in (dt.date.today(), run_today):
+                continue
+        elif q.as_of_date(run_today) != as_of:
+            continue
+        today = run_today
+        result = search(q.question, q.as_of_date(run_today))
+        try:
+            ans = load_saved_answer(folder, q.id, result, today)
+        except StalePrompt:
+            continue
+        if ans is not None:
+            return ans, folder.name
+    return None

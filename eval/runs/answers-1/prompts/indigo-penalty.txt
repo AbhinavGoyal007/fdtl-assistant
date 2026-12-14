@@ -1,0 +1,89 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="PIB: IndiGo disruption findings and penalties | issued 17 Jan 2026 | statement | p. 1">
+[1.1] Indigo Flight Disruptions- December 2025: Findings, Enforcement Action and Systemic Reforms Posted On: 17 JAN 2026 8:46PM by PIB Delhi
+[1.2] Following the large-scale delays and cancellations reported by M/s IndiGo during the period from 3rd to 5th December 2025—resulting in the cancellation of 2,507 flights and delays of 1,852 flights and causing inconvenience to over three lakh passengers stranded at various airports, on the directions of MoCA, a four-member Committee was constituted by DGCA to undertake a comprehensive review and assessment of the circumstances leading to the operational disruptions of M/s IndiGo.
+[1.3] The Committee conducted a detailed inquiry and took statements of the relevant stakeholders and thoroughly studied the network planning, rostering and software being deployed by Indigo for the same.
+[1.4] The key findings of the Inquiry Committee were that the primary causes for the disruption were over-optimisation of operations, inadequate regulatory preparedness along with deficiencies in system software support and shortcomings in management structure and operational control on the part of M/s IndiGo.
+[1.5] The Committee observed that the airline’s management failed to adequately identify planning deficiencies, maintain sufficient operational buffer, and effectively implement the revised Flight Duty Time Limitation (FDTL) provisions.
+[1.6] These lapses resulted in widespread flight delays and large-scale cancellations, causing inconvenience to passengers.
+</search_result>
+
+<search_result index="2" title="PIB: Minister's statement on the IndiGo disruption | issued 05 Dec 2025 | statement | p. 1">
+[2.1] Statement by Minister of Civil Aviation Shri Ram Mohan Naidu on the Indigo Service Disruption प्रविष्टि तिथि: 05 DEC 2025 4:45PM by PIB Delhi Ministry of Civil Aviation has taken urgent and proactive measures to address the ongoing disruption in flight schedules, particularly those of Indigo Airlines.
+[2.2] The Flight Duty Time Limitations (FDTL) orders of the DGCA have been placed in abeyance with immediate effect.
+[2.3] Without compromising on air safety, this decision has been taken solely in the interest of passengers, especially senior citizens, students, patients, and others who rely on timely air travel for essential needs.
+[2.4] In addition to this, several operational measures have been directed to ensure that normal airline services are restored at the earliest and that the inconvenience caused to travellers is significantly reduced.
+[2.5] Based on the immediate implementation of these directives, we expect that flight schedules will begin to stabilise and return to normal by tomorrow. We anticipate that complete restoration of services will be achieved within the next three days.
+[2.6] To support passengers during this period, airlines have been instructed to provide regular and accurate updates through enhanced online information systems, enabling passengers to monitor real-time flight status from their homes.
+[2.7] In case of any flight cancellations, the airlines will issue full refunds automatically, without the need for passengers to make any requests. Passengers who are stranded due to prolonged delays will be provided hotel accommodation arranged directly by the airlines.
+</search_result>
+
+<search_result index="3" title="News On AIR: IndiGo's FDTL exemptions end | issued 11 Feb 2026 | statement | p. 1">
+[3.1] February 11, 2026 1:20 PM DGCA says temporary FDTL exemptions granted to IndiGo concludes Directorate General of Civil Aviation (DGCA) has informed that the one-time temporary exemptions granted to IndiGo Airlines from certain Flight Duty Time Limitation (FDTL) provisions have concluded.
+[3.2] DGCA said that the airline is now required to fully comply with the approved regulatory framework. In a statement, the aviation regulator said the exemptions, earlier provided in view of the massive flight disruptions during early December 2025, were valid only till yesterday.
+[3.3] The exemptions were aimed at stabilising operations while safeguarding passenger safety and interests.
+[3.4] DGCA noted that during the exemption period, IndiGo’s flight operations were closely monitored through periodic reviews, deployment of DGCA officials at airports, and real-time oversight at the airline’s Operations Control Centre.
+[3.5] The regulator also said that IndiGo has informed it of its preparedness to implement the approved FDTL scheme. The airline further informed the DGCA that it has put in place the necessary operational, rostering, and monitoring arrangements to ensure full compliance with the norms with effect from today.
+</search_result>
+
+<search_result index="4" title="PIB: Minister's review meeting with IndiGo | issued 04 Dec 2025 | statement | p. 1">
+[4.1] MoCA takes serious note of operational disruptions and cancellations of flights across IndiGo’s network Shri Kinjarapu Ram Mohan Naidu chairs high-level review meeting with IndiGo’s senior management The Minister expressed clear displeasure of handling the situation by the airline Posted On:
+[4.2] 04 DEC 2025 9:34PM by PIB Delhi Ministry of Civil Aviation has taken serious note of the recent operational disruptions and cancellations of flights across IndiGo’s network.
+[4.3] Minister of Civil Aviation, Shri Kinjarapu Ram Mohan Naidu, personally chaired a high-level review meeting with IndiGo’s senior management in the presence of the Secretary, Civil Aviation, Director General of Civil Aviation (DGCA), senior officials of the Ministry, and the Airports Authority of India (AAI).
+[4.4] During the meeting, IndiGo presented data on cancellations and attributed the disruption to challenges in crew planning and implementation of the revised Flight Duty Time Limitations (FDTL) norms, along with seasonal weather-related constraints.
+[4.5] It was noted that the revised FDTL regulations were implemented in phases as per Hon’ble Court directions to ensure improved fatigue management and enhanced flight safety.
+[4.6] Shri Ram Mohan Naidu expressed clear displeasure regarding the manner in which the situation has been handled by the airline, and stressed that ample preparatory time had been available to ensure a seamless transition to the new regulatory requirements.
+[4.7] The Minister further directed IndiGo to urgently normalize operations and to ensure that there is no increase in airfares due to the current situation.
+</search_result>
+
+<search_result index="5" title="PIB: IndiGo disruption findings and penalties | issued 17 Jan 2026 | statement | p. 1">
+[5.1] DGCA also recognizes that the turnaround achieved by M/s IndiGo was notably swift, and the airline was able to restore its operations to normal levels within a very short period of time.
+[5.2] DGCA also recognises that apart from ensuring timely refunds and CAR compensation to the affected passengers, on the directions of MoCA Indigo has additionally extended a ‘Gesture of Care’ (GoC) voucher of ₹10,000 having a validity of 12 months for flights that were cancelled or delayed by more than 3 hours from 3rd to 5th December 2025.
+[5.3] Further, on the directions of MoCA, an internal inquiry is being undertaken to identify and implement systemic improvements within the DGCA.
+[5.4] DGCA reiterates that safety and regulatory compliance remains paramount, and that all enforcement actions are directed towards strengthening systemic resilience and ensuring sustained operational safety in civil aviation, ensuring that the legitimate interests and well-being of pilots, crew and other operational personnel are duly safeguarded.
+[5.5] *** Divyanshu Kumar
+</search_result>
+
+<search_result index="6" title="PIB: IndiGo disruption findings and penalties | issued 17 Jan 2026 | statement | p. 1">
+[6.1] Additionally, Warnings have also been issued to Deputy Head–Flight Operations, AVP–Crew Resource Planning, and Director–Flight Operations for operational, supervisory, manpower planning, and roster management lapses.
+[6.2] Further, M/s IndiGo has been directed to take appropriate action against any other personnel identified through its internal inquiry and submit a compliance report to DGCA.
+[6.3] In addition to individual enforcement actions, one time financial penalty is imposed on M/s Indigo Airlines for non-compliance with directions issued under Rule 133A of the Aircraft Rules, 1937, attracting penalties under the applicable statutory provisions as per following details: Sl. No.
+[6.4] CAR Reference Nature of Non-Compliance Penalty Prescribed CAR 7/J/III (FDTL CAR) Failure to establish and effectively implement a scheme for compliance with limits of Flight Time, Flight Duty Period, Duty Period and Rest Periods; inadequate buffer margins in roster planning ₹30,00,000
+[6.5] CAR 7/J/III Failure to strike balance between commercial imperatives and crew members’ ability to work effectively ₹30,00,000 CAR 8/O/VII – Part A (General) Non-compliance with instructions outlining responsibilities of operations personnel pertaining to the conduct of flight operations ₹30,00,000
+[6.6] CAR 8/O/II – Para 3.1.4 Improper delegation and exercise of operational control responsibilities contrary to approved methods ₹30,00,000 CAR 3/C/II – Annexure III, Para 1 Failure of accountable management to ensure overall functioning, financing, and conduct of operations to DGCA standards ₹30,00,000
+</search_result>
+
+<search_result index="7" title="PIB: Minister's statement on the IndiGo disruption | issued 05 Dec 2025 | statement | p. 1">
+[7.1] Special priority is being accorded to senior citizens and differently abled. They will be provided lounge access and every possible assistance to ensure that their travel experience remains comfortable. Furthermore, refreshments and essential services will be provided to all passengers affected by delayed flights.
+[7.2] The Ministry of Civil Aviation has established a 24×7 Control Room (011-24610843, 011-24693963, 096503-91859) that is monitoring the situation on a real-time basis to ensure swift corrective action, effective coordination, and immediate resolution of issues as they arise.
+[7.3] High-Level Inquiry Ordered The Government of India has decided to institute a high-level inquiry into this disruption.
+[7.4] The inquiry will examine what went wrong at Indigo, determine accountability wherever required for appropriate actions, and recommend measures to prevent similar disruptions in the future, ensuring that passengers do not face such hardships again.
+[7.5] Our Assurance to the Nation The Central Government is fully alert to the difficulties being faced by air passengers and remains in continuous consultation with airlines and all relevant stakeholders.
+[7.6] Every necessary measure, including regulatory relaxations as permitted by DGCA, is being taken to stabilise airline operations and alleviate public inconvenience at the earliest possible time. Passenger care, safety, and convenience continue to remain the highest priority of the Government of India.
+[7.7] ***** Divyanshu Kumar
+</search_result>
+
+<search_result index="8" title="PIB: IndiGo disruption findings and penalties | issued 17 Jan 2026 | statement | p. 1">
+[8.1] In addition to the above, Indigo has been ordered to pledge a bank guarantee of ₹ 50 crore in favour of DGCA, to ensure compliance with the directives and long term systemic correction.
+[8.2] The Bank Guarantee–linked reform framework of ₹50 crore titled the IndiGo Systemic Reform Assurance Scheme (ISRAS) for IndiGo, under which phased release of the Bank Guarantee is strictly tied to DGCA-verified implementation of reforms across four pillars—leadership and governance (₹10 crore upon certification within 3 months), manpower planning, rostering and fatigue-risk management (₹15 crore linked to initial and sustained compliance over 6 months), digital systems and operational resilience (₹15 crore upon acceptance of upgrades and safeguards within 9 months), and board-level oversight with sustained compliance (₹10 crore after six months of continued adherence over a 9–15 month period).
+[8.3] Release of the bank guarantee will be contingent upon independent verification and certification by DGCA at each stage.
+[8.4] This has been undertaken to ensure that systemic reforms being undertaken are closely monitored by MoCA and DGCA in coordination with senior management of Indigo in the interest of aviation ecosystem improvement.
+</search_result>
+
+Answer for the rules as they stood on 14 December 2026.
+
+Question: What total penalty did DGCA impose on IndiGo over the December 2025 disruption?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

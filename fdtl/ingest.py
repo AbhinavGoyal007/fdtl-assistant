@@ -18,7 +18,7 @@ from .sources import Source, sha256_of
 
 # Bump when extraction, splitting or the embedding model changes: documents imported by an older
 # pipeline are then imported again even though their files did not change.
-PIPELINE = f"split-3+{config.EMBED_MODEL}"
+PIPELINE = f"split-4+{config.EMBED_MODEL}"
 
 
 @dataclass
@@ -55,6 +55,11 @@ def import_source(source: Source, force: bool = False) -> ImportResult:
         passages = split_into_passages(pages)
         if not passages:
             raise ValueError("no text found in the file, even after OCR")
+        # A passage with no heading of its own (web pages, Parliament answers) is indexed under the
+        # document title, so a chunk cut from the middle of a table still says what it is about.
+        for p in passages:
+            if not p.heading:
+                p.heading = source.title
         vectors = embed_passages([passage_embedding_text(p.heading, p.text) for p in passages])
         ocr_pages = sum(1 for p in pages if p.ocr)
 

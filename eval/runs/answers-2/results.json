@@ -1,0 +1,646 @@
+[
+  {
+    "id": "weekly-rest",
+    "kind": "simple",
+    "question": "How much weekly rest must a pilot get?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: minimum weekly rest of continuous 48 hours including two local nights": [
+        "car-7j3-2024-rev2:43"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 2,
+    "fused_rank": 1,
+    "rerank_rank": 8,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:44",
+      "car-7j3-2024-rev2:57"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "A pilot must get a weekly rest of at least 48 continuous hours, including two local nights, and there must never be more than 168 hours between the end of one weekly rest and the start of the next. This is the rule in DGCA CAR 7-J-III (Rev 2), issued 26 Mar 2024, which the library shows as having no later replacement.[1] The weekly rest must be given at home base or temporary home base, and the 168 hours is counted from the end of the preceding weekly rest.[2] The weekly rest rises to 60 hours including two local nights if the crew has done more than 3 duties that encroach into the Night Duty period in the preceding 168 hours.[3] After ULR flights, the rest on return to home base is at least 120 hours free of all duties, increasing by 24 hours after two consecutive ULR flights, and this period includes the weekly rest.[4][5]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "weekly-rest-60",
+    "kind": "simple",
+    "question": "When does a pilot's weekly rest go up to 60 hours?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: weekly rest shall be increased to 60 hours": [
+        "car-7j3-2024-rev2:44"
+      ]
+    },
+    "keyword_rank": 3,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "A pilot's weekly rest is increased to 60 hours, including 2 local nights, when the crew undertakes more than 3 duties in which the flight duty period encroaches into the Night Duty period, within the preceding 168 hours.[1] The source is DGCA CAR 7-J-III (Rev 2), Issue III, Rev 2, issued 26 Mar 2024, para 10.6.1, which the library lists with no later replacement. The passage does not state any later change, so it is the rule that applies on 14 December 2026 as far as these documents show.[1]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "night-duty-definition",
+    "kind": "simple",
+    "question": "What counts as night duty?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: encroaching upon any portion of the time period between 0000 hrs and 0600 hrs": [
+        "car-7j3-2024-rev2:13"
+      ]
+    },
+    "keyword_rank": 22,
+    "vector_rank": 4,
+    "fused_rank": 9,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:24"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "Night duty is any duty period that overlaps any part of the time from 0000 to 0600 hrs in the time zone the crew is acclimatised to.[1] This is separate from local night, which is a period of 8 hours between 2200 and 0800 hrs local time.[2][1] The operator must define eight hours of local night to cater for seasonal schedules and fleet type.[3] These passages are from DGCA CAR 7-J-III (Rev 2), issued 26 March 2024, which the library lists with no later replacement.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "night-landings",
+    "kind": "table",
+    "question": "How many landings can a pilot make in a flight duty that encroaches on night duty?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: For operations encroaching night duty": [
+        "car-7j3-2024-rev2:33",
+        "car-7j3-2024-rev2:34"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 3,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "For a flight duty that encroaches on night duty, the search results give a maximum of 2 landings under para 6.1.4, with an 8-hour maximum flight duty period. The table text is garbled in the search results, so this pairing should be checked against the source CAR.[1][2] Para 6.1.4 applies only to flight operations within the 'acclimatized' zone.[3] The increase to 4 landings in Note 3 applies to cargo operations only and not to flight crew on passenger flights in the same duty cycle.[3]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "fdp-six-landings",
+    "kind": "table",
+    "question": "What is the maximum flight duty period for a two-pilot crew doing six landings?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: 6.1.1 8 hrs 11.30 5": [
+        "car-7j3-2024-rev2:33"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:34",
+      "car-7j3-2024-rev2:58"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "For a two-pilot crew making six landings, the maximum flight duty period is 11 hours, per the DGCA CAR 7-J-III (Rev 2) table in sub-para 6.1.1 (issued 26 Mar 2024; the library shows no later replacement).[1] The table text is garbled in the search result, so the pairing of 11 hours with six landings should be checked against the original table. The same row lists a flight time of 8 hours.[1] The duty period in any 24 hours may not exceed the flight duty period limit by more than one hour.[2] Under unforeseen operational circumstances the flight duty period may be extended by up to 2 hours, subject to a cumulative limit of 8 hours in any 28 consecutive days.[3][4][5]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "augmented-isolated-seat",
+    "kind": "table",
+    "question": "What is the maximum flight duty period for a three-pilot crew when the rest facility is an isolated rest seat?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: 12 hrs 16 hrs 15 hrs 14 hrs 2": [
+        "car-7j3-2024-rev2:35"
+      ]
+    },
+    "keyword_rank": 2,
+    "vector_rank": 2,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": "answer",
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:21"
+    ],
+    "missing": [
+      "\\b15 ?(hrs|hours)"
+    ],
+    "wrong": [],
+    "answer": "For a three-pilot crew (3 Crew Operation) with an isolated rest seat, the maximum flight duty period is 14 hours under DGCA CAR 7-J-III (Rev 2), issued 26 Mar 2024, which has no later replacement in the library.[1] The limit is reduced when the duty period touches the window of circadian low (WOCL, 0200h to 0600h in the acclimatized time zone). If the FDP starts in the WOCL, the maximum is reduced by 100% of the encroachment, up to a maximum of 2 hours. If it ends in or fully encompasses the WOCL, the maximum is reduced by 50% of the encroachment.[2][3][4]",
+    "passed": false,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "cumulative-7-days",
+    "kind": "table",
+    "question": "What is the most a pilot can fly in 7 consecutive days?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: In 7 consecutive days 35 60": [
+        "car-7j3-2024-rev2:38"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:58"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "A pilot may fly at most 35 hours of flight time in any 7 consecutive days, and the maximum cumulative flight duty period in those 7 days is 60 hours.[1] These limits are in CAR 7-J-III (Rev 2), para 8.1. The documents found show no later replacement, so they are the limits for 14 December 2026.[1] Unforeseen operational circumstances can extend flight time by up to 1 hour under para 16.1(a), but such extensions are capped at 4 hours of flight time in any 28 days under para 16.1(d). Only paras 8.1 to 8.4 can be extended this way.[2][3][4]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "consecutive-nights",
+    "kind": "simple",
+    "question": "How many nights in a row can a pilot be rostered for duty between midnight and 6 am?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: for more than two consecutive nights except once within a period of 168 hours": [
+        "car-7j3-2024-rev2:49"
+      ]
+    },
+    "keyword_rank": 8,
+    "vector_rank": 2,
+    "fused_rank": 4,
+    "rerank_rank": 4,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:50"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "A pilot may not be detailed or undertake flight duty between 0000 and 0600 local time for more than two consecutive nights, except once within a period of 168 hours.[1] If the pilot remains less than 48 hours away from home base or domicile, two consecutive nights are counted by local time at the point of first departure of the flight schedule.[2] The documents found do not address any other exception to this limit. Separately, after consecutive nights, a crew member should not be scheduled for a flight starting between 0000 and 0600 hrs before at least 24 hours, including one local night, has passed from arrival, and before the company local night plus 2 hours.[3]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "rest-before-flight",
+    "kind": "simple",
+    "question": "What is the minimum rest before a flight duty period?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: At least as long as the preceding duty period": [
+        "car-7j3-2024-rev2:40"
+      ]
+    },
+    "keyword_rank": 2,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "The minimum rest before a flight duty period is the longest applicable of: at least as long as the preceding duty period, or 12 hours; 18 hours when crossing more than 3 and up to 7 time zones; or 36 hours when crossing more than 7 time zones.[1][2][3][4][5] If a crew is positioned within the acclimatized zone to operate a flight, the rest after positioning and before the flight is 12 hours, provided the rest under para 10.1 was availed before the positioning.[5][6] This applies under CAR 7-J-III (Rev 2), issued 26 March 2024. The documents found show no later replacement, so this is the text that applies on 14 December 2026.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "split-duty-4h",
+    "kind": "table",
+    "question": "If a pilot gets a 4-hour break in the middle of a duty, how much can the flight duty period be extended?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: A period equal to half the": [
+        "car-7j3-2024-rev2:39"
+      ]
+    },
+    "keyword_rank": 6,
+    "vector_rank": 1,
+    "fused_rank": 3,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev2:58"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "After a split duty break of 3 to 10 hours, the flight duty period may be extended by half the consecutive hours of the break taken. A 4-hour break therefore allows an extension of 2 hours.[1] The parts of the flight duty period before and after the break must each not exceed 10 hours, and the split duty counts in full as FDP. Post-flight, pre-flight and transport time do not count as part of the break.[2][3][4] No extension is permitted if the flight duty period encroaches on the night duty period. Because the break is under 6 hours, the operator must provide accommodation to the crew.[5][6] The unforeseen-circumstances extension in para 16.1 may not be combined with split duty in the same duty period.[7]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "return-time-zones",
+    "kind": "table",
+    "question": "How much rest must a pilot get after returning to home base from a trip that crossed 8 time zones?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: More than 7 72 3": [
+        "car-7j3-2024-rev2:44"
+      ]
+    },
+    "keyword_rank": 2,
+    "vector_rank": 1,
+    "fused_rank": 2,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "After returning to home base from a trip that crossed more than 7 time zones, the crew member must get a minimum rest of 72 hours, including 3 local nights. This applies to the DGCA CAR 7-J-III (Rev 2) text dated 26 Mar 2024, which the search results show as having no later replacement in this library, and the rules are taken as they stood on 14 December 2026.[1][2] The rest is meant to compensate for the effects of time zone differences on flight crew.[3]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "records-kept",
+    "kind": "simple",
+    "question": "How long must airlines keep records of pilots' duty and rest?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: Records shall be kept for 18 months": [
+        "car-7j3-2024-rev2:59"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "Airlines must keep records of each flight crew member's duty and rest for 18 months, so that they can be inspected by the operator's personnel and by DGCA officers (DGCA CAR 7-J-III (Rev 2), issued 26 Mar 2024, para 17.1).[1] For each crew member, the records must include the start, duration and end of each flight duty period and each duty period, rest periods, flight time, and cumulative flight time (para 17.2).[2][3][4][5][6] The records may be made available to flight crew on request (para 17.1).[7]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "unforeseen-extension",
+    "kind": "simple",
+    "question": "By how much can the flight duty period be extended because of unforeseen operational circumstances?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "car-7j3-2024-rev2: FDP by maximum of 02 hours": [
+        "car-7j3-2024-rev2:58"
+      ]
+    },
+    "keyword_rank": 4,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "The flight duty period (FDP) can be extended by a maximum of 2 hours because of unforeseen operational circumstances.[1] Flight time can be extended by a maximum of 1 hour.[2] These extensions are capped cumulatively at 4 hours of flight time and 8 hours of FDP in any period of 28 consecutive days.[3] If the FDP extension is up to 1 hour, the rest increases by 2 hours; if it is beyond 1 hour, the rest increases by 4 hours. Extension of the maximum basic FDP cannot be combined with split duty in the same duty period.[4][5][6]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "deadline-jan-2024",
+    "kind": "version",
+    "question": "By what date did airlines have to move from the 2019 rules to the new rules?",
+    "as_of": "2024-02-15",
+    "evidence": {
+      "car-7j3-2024-rev1: or 01 June 2024 whichever is earlier": [
+        "car-7j3-2024-rev1:4"
+      ]
+    },
+    "keyword_rank": 9,
+    "vector_rank": 5,
+    "fused_rank": 5,
+    "rerank_rank": 3,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "car-7j3-2024-rev1:0",
+      "ls-au485-2024-07-25:0"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "Airlines had to move to the new rules by 1 June 2024. On 15 February 2024, operators could keep working under Issue III dated 24 April 2019 only until their own scheme was approved under the new CAR or 1 June 2024, whichever came first.[1][2] No operator or crew member could operate beyond 1 June 2024 unless the new CAR's requirements were complied with.[3] A later Lok Sabha answer of 25 July 2024 says Revision 2 dated 26 March 2024 contains the new norms and lets operators continue under the 2019 rules until their schemes are approved. It gives no 1 June date and is a later statement, not the text in force on 15 February 2024.[4][5]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "deadline-after-rev2",
+    "kind": "version",
+    "question": "Is there still a fixed date by which airlines must move from the 2019 rules to the new rules?",
+    "as_of": "2024-04-15",
+    "evidence": {
+      "car-7j3-2024-rev2: till approval of their respective scheme in compliance with this CAR": [
+        "car-7j3-2024-rev2:4"
+      ]
+    },
+    "keyword_rank": 10,
+    "vector_rank": 7,
+    "fused_rank": 5,
+    "rerank_rank": 4,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "ls-au485-2024-07-25:0"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "No fixed date appears in the documents found. For the rules as they stood on 15 April 2024, Rev 2 of CAR Section 7 Series J Part III (dated 26 March 2024) para 2.2 lets operators keep operating under the 2019 Issue III until their own scheme is approved under Rev 2.[1] The Lok Sabha answer of 25 July 2024, a statement issued after the date asked about, repeats the same transition clause and gives no deadline. The 1.6.2024 date appears only in the member's question, not in the answer.[2][3][4] Missing from the documents found: any date by which operators must get their scheme approved, or any date on which the 2019 rules end.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "cabin-crew-out-of-scope",
+    "kind": "negative",
+    "question": "What are the flight duty limits for cabin crew?",
+    "as_of": "2026-12-14",
+    "evidence": {},
+    "keyword_rank": null,
+    "vector_rank": null,
+    "fused_rank": null,
+    "rerank_rank": null,
+    "sent": false,
+    "first_failure": null,
+    "cited_evidence": false,
+    "cited_other": [
+      "car-7j3-2024-rev2:2"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "The documents found do not answer this question. They do not set flight duty limits for cabin crew. The only rule set found is DGCA CAR 7-J-III (Rev 2), issued 26 Mar 2024 with no later replacement in this library, and it states its limitations are for flight crew.[1] Missing: any cabin crew flight time, flight duty period or rest limits, which would need a cabin crew rule or order.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "implemented-june-2024",
+    "kind": "version",
+    "question": "Were the new pilot duty norms implemented from 1 June 2024?",
+    "as_of": "2024-08-01",
+    "evidence": {
+      "ls-au485-2024-07-25: till approval of their respective scheme in compliance with the aforesaid Revision 2": [
+        "ls-au485-2024-07-25:0"
+      ],
+      "car-7j3-2024-rev2: till approval of their respective scheme in compliance with this CAR": [
+        "car-7j3-2024-rev2:4"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "The documents found do not confirm that the new pilot duty norms were implemented from 1 June 2024. The 25 July 2024 Lok Sabha answer says DGCA issued Revision 2 to CAR Section 7 Series J Part III Issue III dated 26 March 2024, which contains the pilot duty norms.[1] Under para 2.2, operators could continue to operate under Revision 1 dated 24 April 2019 until their scheme under Revision 2 was approved.[2][3] The documents do not give the date each operator's scheme was approved, so they cannot show whether the new norms applied on 1 June 2024.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "implemented-in-phases",
+    "kind": "event",
+    "question": "Were the revised FDTL rules brought in all at once?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "pib-2199130-2025-12-04: implemented in phases as per Hon’ble Court directions": [
+        "pib-2199130-2025-12-04:0"
+      ]
+    },
+    "keyword_rank": 5,
+    "vector_rank": 14,
+    "fused_rank": 10,
+    "rerank_rank": 5,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "newsonair-2026-02-11:0",
+      "pib-2199455-2025-12-05:0",
+      "pib-2215709-2026-01-17:3"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "No. The documents found say the revised FDTL regulations were implemented in phases, as directed by the Hon'ble Court, to improve fatigue management and flight safety.[1] They do not list the phases or their dates, so the timing of each phase cannot be confirmed from these documents. The DGCA FDTL orders were placed in abeyance with immediate effect on 5 December 2025. DGCA's one-time temporary exemptions for IndiGo, which had been granted from certain FDTL provisions, concluded and were valid only until 10 February 2026.[2][3][4] A later PIB finding states that IndiGo continued to fail to comply with CAR 7/J/III for 68 days, from 5 December 2025 to 10 February 2026.[5]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "abeyance-today",
+    "kind": "event",
+    "question": "Are the DGCA's FDTL orders still in abeyance?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "newsonair-2026-02-11: required to fully comply with the approved regulatory framework": [
+        "newsonair-2026-02-11:0"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 1,
+    "fused_rank": 1,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "pib-2199455-2025-12-05:0"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "The documents found do not show the FDTL orders still in abeyance on 14 December 2026. The latest source says the exemptions ended and full compliance resumed.[1][2][3] The abeyance was announced on 5 December 2025 with immediate effect, and no end date was given.[4] The 11 February 2026 DGCA statement says the one-time exemptions granted to IndiGo were valid only until 10 February 2026, and that IndiGo must comply fully from 11 February 2026. It does not expressly say the 5 December abeyance was withdrawn, so the documents do not confirm that point.[2][3]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "indigo-exempt-today",
+    "kind": "event",
+    "question": "Is IndiGo still exempt from the night duty rules?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "newsonair-2026-02-11: exemptions granted to IndiGo Airlines from certain Flight Duty Time Limitation (FDTL) provisions have concluded": [
+        "newsonair-2026-02-11:0"
+      ]
+    },
+    "keyword_rank": 1,
+    "vector_rank": 2,
+    "fused_rank": 1,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "pib-2199455-2025-12-05:0"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "The documents found do not say whether IndiGo is exempt from the night duty rules, because none of them mention night duty. The one-time temporary FDTL exemptions granted to IndiGo ended on 10 February 2026, as announced on 11 February 2026, and the airline had to fully comply with the approved framework from 11 February 2026.[1][2][3] A Ministry statement of 5 December 2025 said the DGCA FDTL orders were placed in abeyance from that date, but the documents do not say which provisions that covered or whether it was later reversed.[4] No document found covers the period after 11 February 2026, so they cannot confirm IndiGo's status on 14 December 2026.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "indigo-paras-not-followed",
+    "kind": "event",
+    "question": "Which FDTL paragraphs did IndiGo not comply with after the December 2025 disruption, and for how long?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "pib-2215709-2026-01-17: Para 3.11 and Para 6.1.4) for a period of 68 days": [
+        "pib-2215709-2026-01-17:3"
+      ]
+    },
+    "keyword_rank": 8,
+    "vector_rank": 4,
+    "fused_rank": 7,
+    "rerank_rank": 1,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [
+      "newsonair-2026-02-11:0",
+      "pib-2199455-2025-12-05:0",
+      "pib-2215709-2026-01-17:2"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "The PIB statement says IndiGo was in continued non-compliance with CAR 7/J/III (Revised FDTL CAR) Para 3.11 and Para 6.1.4 for 68 days, from 5 December 2025 to 10 February 2026 inclusive.[1][2] The findings cover failures to keep flight time, flight duty period, duty period and rest period limits, and inadequate roster buffer margins under the FDTL CAR.[3][4] The FDTL orders were placed in abeyance on 5 December 2025, and DGCA's one-time temporary exemptions for IndiGo ended on 10 February 2026, with full compliance required from 11 February 2026.[5][6] The documents found do not reconcile the 68-day non-compliance finding with the abeyance and exemption period, which covers the same dates, and they do not name the specific flight time or rest limits that were breached.",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "indigo-penalty",
+    "kind": "event",
+    "question": "What total penalty did DGCA impose on IndiGo over the December 2025 disruption?",
+    "as_of": "2026-12-14",
+    "evidence": {
+      "pib-2215709-2026-01-17: Total Penalty Imposed": [
+        "pib-2215709-2026-01-17:3"
+      ]
+    },
+    "keyword_rank": 2,
+    "vector_rank": 6,
+    "fused_rank": 3,
+    "rerank_rank": 2,
+    "sent": true,
+    "first_failure": null,
+    "cited_evidence": true,
+    "cited_other": [],
+    "missing": [],
+    "wrong": [],
+    "answer": "DGCA imposed a total penalty of ₹22.20 crore (Rupees Twenty-Two Crore Twenty Lakh Only) on IndiGo over the December 2025 disruption. It is made up of ₹1.80 crore in one-time systemic penalties and ₹20.40 crore for continued non-compliance.[1] The continued non-compliance penalty was ₹30,00,000 per day for 68 days, from 5 December 2025 to 10 February 2026 (both inclusive), for non-compliance with paras 3.11 and 6.1.4 of the revised FDTL CAR.[2][3]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "night-rules-dec-2025",
+    "kind": "version",
+    "question": "Did IndiGo have to follow the night duty limits on 20 December 2025?",
+    "as_of": "2025-12-20",
+    "evidence": {
+      "pib-2215709-2026-01-17: from 05 December 2025 to 10 February 2026": [
+        "pib-2215709-2026-01-17:3"
+      ]
+    },
+    "keyword_rank": 6,
+    "vector_rank": 6,
+    "fused_rank": 5,
+    "rerank_rank": 3,
+    "sent": true,
+    "first_failure": "answer",
+    "cited_evidence": true,
+    "cited_other": [
+      "newsonair-2026-02-11:0",
+      "pib-2199455-2025-12-05:0"
+    ],
+    "missing": [],
+    "wrong": [
+      "do(es)? not answer",
+      "none of them mention"
+    ],
+    "answer": "The documents found do not answer this. None of them mention night duty limits, so they cannot confirm whether those limits applied to IndiGo on 20 December 2025. On 5 December 2025 the Minister said the DGCA FDTL orders were placed in abeyance with immediate effect, without naming which provisions.[1] DGCA later said IndiGo's one-time temporary exemptions from certain FDTL provisions were valid until 10 February 2026, and that full compliance was required from 11 February 2026.[2][3] A later PIB finding (17 January 2026) says IndiGo was in continued non-compliance with CAR 7/J/III paras 3.11 and 6.1.4 from 5 December 2025 to 10 February 2026. That conflicts with the abeyance and does not say which limits, night duty included, were covered.[4]",
+    "passed": false,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  },
+  {
+    "id": "rules-2019-not-in-library",
+    "kind": "negative",
+    "question": "How much weekly rest did the 2019 version of the rules require?",
+    "as_of": "all versions",
+    "evidence": {},
+    "keyword_rank": null,
+    "vector_rank": null,
+    "fused_rank": null,
+    "rerank_rank": null,
+    "sent": false,
+    "first_failure": null,
+    "cited_evidence": false,
+    "cited_other": [
+      "car-7j3-2024-rev1:43",
+      "car-7j3-2024-rev1:44",
+      "car-7j3-2024-rev2:43",
+      "car-7j3-2024-rev2:44"
+    ],
+    "missing": [],
+    "wrong": [],
+    "answer": "The documents found do not answer this question, because none of them is a 2019 version of the rules. The versions found are CAR 7-J-III Rev 1 (issued 8 Jan 2024, replaced 26 Mar 2024) and Rev 2 (issued 26 Mar 2024, no later replacement in this library). Both require a minimum weekly rest of continuous 48 hours including two local nights, with never more than 168 hours between the end of one weekly rest and the start of the next.[1][2] Both versions also raise weekly rest to 60 hours including two local nights when the crew has more than 3 duties in the preceding 168 hours that encroach into the Night Duty period.[3][4]",
+    "passed": true,
+    "model": "claude-haiku-5-5",
+    "bad_cites": 0
+  }
+]

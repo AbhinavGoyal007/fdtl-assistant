@@ -23,8 +23,12 @@ _COLUMNS = """
 
 # A document is searchable on a date if it had been issued (or come into force) by then and had not
 # been replaced. With no date, every version is searchable.
-_IN_FORCE = """
-    (%(as_of)s::date is null or (
+# The date filter chooses which version of a rule applies. Statements (government releases,
+# Parliament answers) are not versions of a rule, and one issued later can describe what applied
+# earlier, so they are always searchable; their issue date goes into the title the model sees.
+STATEMENT_LIBRARIES = ("government", "parliament")
+_IN_FORCE = f"""
+    (%(as_of)s::date is null or d.library in {STATEMENT_LIBRARIES!r} or (
         coalesce(d.in_force_from, d.issued_on) <= %(as_of)s::date
         and (d.in_force_to is null or d.in_force_to > %(as_of)s::date)))
 """

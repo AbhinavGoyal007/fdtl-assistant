@@ -13,7 +13,8 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from . import config, db
-from .answer import MissingCredentials, answer
+from .answer import MissingCredentials, answer, has_api_credentials
+from .evaluate import find_saved_answer
 from .search import search
 from .trace import save_trace
 
@@ -45,7 +46,21 @@ def ask(request: AskRequest) -> dict:
     result = search(request.question.strip(), _parse_as_of(request.as_of, today))
     ans = None
     error = None
-    if request.answer:
+    note = None
+    if request.answer and not has_api_credentials():
+        saved = find_saved_answer(result.query, result.as_of)
+        if saved:
+            ans, run_name = saved
+            note = (
+                f"No API key is set, so this is the saved answer from eval run '{run_name}' "
+                f"({ans.model}), written for exactly the passages below."
+            )
+        else:
+            error = (
+                "No API key is set, and there is no saved answer for this question. Put ANTHROPIC_API_KEY=... "
+                "in the .env file and restart to get answers to any question. The search results are shown below."
+            )
+    elif request.answer:
         try:
             ans = answer(result, today)
         except MissingCredentials as exc:
@@ -72,6 +87,7 @@ def ask(request: AskRequest) -> dict:
             "usage": ans.usage,
         },
         "error": error,
+        "note": note,
         "sent": [c.passage_id for c in result.selected],
         "candidates": [c.to_json() for c in result.candidates[:40]],
         "timings_ms": {k: round(v) for k, v in result.timings_ms.items()},

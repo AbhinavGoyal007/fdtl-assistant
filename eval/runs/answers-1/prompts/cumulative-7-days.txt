@@ -1,0 +1,72 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7.2–7.2.2 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[1.1] 7.2 AUGMENTATION OF FLIGHT CREW AND INFLIGHT REST 7.2.1 The operator shall ensure that a Rated Captain is always on duty during the in- flight rest of the other Flight crew. 7.2.2 The minimum in-flight rest period shall be a consecutive 90 minutes period for
+[1.2] each crew member and 2 consecutive hours for the flight crew members at control during landing.
+</search_result>
+
+<search_result index="2" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 8–8.5 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[2.1] 8. MAXIMUM CUMULATIVE FLIGHT TIME AND DUTY PERIOD LIMITATIONS Maximum Flight Maximum Sub Maximum Cumulative Time Limitation Cumulative Para Flight Time Limitations (in Hours) Duty Period 8.1 In 7 consecutive days 35 60 8.2 In 14 consecutive days 65 100 8.3 In 28 consecutive days 100 190
+[2.2] 8.4 In 90 consecutive day 300 600 8.5 In 365 consecutive days 1000 1800
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 13–13.2 | p. 13 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 13. CONSECUTIVE NIGHT OPERATION 13.1 Flight crew shall neither be detailed nor undertake any flight duty between periods embracing 0000 to 0600 hrs local time for more than two consecutive nights except once within a period of 168 hours. 13.2 For a flight crew member remaining less than 48 hours away from home-base/
+[3.2] domicile time, two consecutive nights is estimated to be referred to local time at the point of first departure of flight schedule
+</search_result>
+
+<search_result index="4" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 13.3 | p. 14 | page last revised: Rev 1 dated 8th JAN 2024">
+[4.1] 13.3 When a crew has undertaken duties in consecutive nights, then for transition to flights beyond period 0000 to 0600 hrs, he/ she should not be scheduled for a flight which is commencing prior to, at least 24 hrs including one local night from arrival of the flight and prior to company local night plus 2 hrs.
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 16–16.1 | pp. 15-16 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 16. UNFORSEEN OPERATIONAL CIRUMSTANCES 16.1 Flight Time, Flight Duty Period and Landing may be extended due to unforeseen operational circumstances as follows:
+[5.2] a) Flight Time by maximum of 01 hour.
+[5.3] b) FDP by maximum of 02 hours.
+[5.4] c) Only one extra landing may be carried out in the event of a diversion to complete the flight, including a consecutive night for completion of the flight.
+[5.5] d) The above is subject to a cumulative limit of maximum of 04 hours (Flight Time) and maximum of 08 hrs (FDP) during any period of 28 consecutive days.
+[5.6] e) In event of Flight Duty Period extension up to 01 hour or Flight Time extension up to 30 minutes, the rest shall increase by 02 hours.
+[5.7] f) In event of Flight Duty Period extension beyond 01 hour or Flight Time extension beyond 30 minutes, the rest shall increase by 04 hours.
+[5.8] g) Extension of the maximum basic FDP shall not be combined with split duty in the same duty period.
+[5.9] h) In case of not utilizing any flight time after commencement of FDP (Reporting) the crew can be utilized after a minimum of twice the time period spent after reporting subject to a minimum limit of 12 hours of rest. Note 1: Provisions of only para 8.1 to 8.4 can be extended by the limits
+[5.10] specified in 16.1 (a) and 16.1 (b). Note 2: PIC in consultation with other Flight Crew members will convey their willingness or consent to the Head of Operations for operating the flight. Note 3:
+[5.11] Head of Operations will submit a quarterly report to the DGCA on all the extensions granted under the provisions of Para 16.1.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7–7.1 | p. 9 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 7 FLIGHT TIME AND FLIGHT DUTY PERIOD LIMITS: AUGMENTED CREW 7.1 The maximum flight time and maximum flight duty period during any 24 hrs are indicated in the following Table. Maximum Flight Duty Period Maximum Max No. of Sub Para Flight Isolated Basic Landings Time Bunk Rest Rest Seat Seat 7.1.1
+[6.2] (3 Crew 12 hrs 16 hrs 15 hrs 14 hrs 2 Operation) 7.1.2 (4 Crew 14 hrs 18 hrs 16 hrs NA 1 Operations) 7.1.3 Above 14 hrs(ULR) 17 hrs 21 hrs NA NA 1 For 4 Crew Operation) Note # 1: For flight operations above the limits specified in Para 7.1.3, specific
+[6.3] approvals to be sought from DGCA on, case-to-case basis for the city pairs and the departure windows of the flights. Note # 2: When the FDP starts in the WOCL, the maximum FDP stated in Para 6.1.3 and Para 7.1 of this CAR shall be reduced by 100% of its encroachment up to a maximum of 2 hours.
+[6.4] When the FDP ends in or fully encompasses the WOCL, the maximum FDP stated in the table shall be reduced by 50% of its encroachment.
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 15.5.1.2–15.5.2 | p. 15 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 15.5.1.2 The in- flight rest plan shall provide for at least one (1) rest period which shall not be less than four (4) hours. 15.5.2 Post ULR Flight Rest Period Flight Crew of the ULR Flight on return to Home Base shall be provided with a period of least 120 hours free of all duties. The rest period shall increase by
+[7.2] 24 hours after 02 consecutive ULR flights. This rest period will include both, ‘the rest on return to base’, as specified at para 10.8 and the ‘weekly rest’ as specified at para 10.6.
+</search_result>
+
+<search_result index="8" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 9–9.2 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[8.1] 9. SPLIT DUTY Split duty shall be as follows: Maximum Extension of the No. Consecutive hours of break Flight Duty Period 9.1 Less than 3 hours Nil A period equal to half the 9.2 Between 3hours and 10 hours consecutive hours break taken 9.3 >10 hours No extension permitted
+[8.2] a) Post-flight and Pre-flight duties / transport time will not be counted as part of break.
+[8.3] b) If the break is more than 6 consecutive hours or encroaches upon the WOCL, then operator will provide Suitable Accommodation. However, if the break is less than 6 hrs., the operator shall provide ‘Accommodation’ to the flight crew.
+[8.4] c) Parts of the Flight Duty Period before and after the break shall not exceed 10 hours.
+[8.5] d) The split duty shall count in full as FDP.
+[8.6] e) No extension shall be permitted if FDP encroaches night duty period
+</search_result>
+
+Answer for the rules as they stood on 14 December 2026.
+
+Question: What is the most a pilot can fly in 7 consecutive days?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

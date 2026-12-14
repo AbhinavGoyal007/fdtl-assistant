@@ -1,0 +1,74 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="PIB: Minister's statement on the IndiGo disruption | issued 05 Dec 2025 | statement | p. 1">
+[1.1] Statement by Minister of Civil Aviation Shri Ram Mohan Naidu on the Indigo Service Disruption प्रविष्टि तिथि: 05 DEC 2025 4:45PM by PIB Delhi Ministry of Civil Aviation has taken urgent and proactive measures to address the ongoing disruption in flight schedules, particularly those of Indigo Airlines.
+[1.2] The Flight Duty Time Limitations (FDTL) orders of the DGCA have been placed in abeyance with immediate effect.
+[1.3] Without compromising on air safety, this decision has been taken solely in the interest of passengers, especially senior citizens, students, patients, and others who rely on timely air travel for essential needs.
+[1.4] In addition to this, several operational measures have been directed to ensure that normal airline services are restored at the earliest and that the inconvenience caused to travellers is significantly reduced.
+[1.5] Based on the immediate implementation of these directives, we expect that flight schedules will begin to stabilise and return to normal by tomorrow. We anticipate that complete restoration of services will be achieved within the next three days.
+[1.6] To support passengers during this period, airlines have been instructed to provide regular and accurate updates through enhanced online information systems, enabling passengers to monitor real-time flight status from their homes.
+[1.7] In case of any flight cancellations, the airlines will issue full refunds automatically, without the need for passengers to make any requests. Passengers who are stranded due to prolonged delays will be provided hotel accommodation arranged directly by the airlines.
+</search_result>
+
+<search_result index="2" title="PIB: Minister's review meeting with IndiGo | issued 04 Dec 2025 | statement | p. 1">
+[2.1] MoCA takes serious note of operational disruptions and cancellations of flights across IndiGo’s network Shri Kinjarapu Ram Mohan Naidu chairs high-level review meeting with IndiGo’s senior management The Minister expressed clear displeasure of handling the situation by the airline Posted On:
+[2.2] 04 DEC 2025 9:34PM by PIB Delhi Ministry of Civil Aviation has taken serious note of the recent operational disruptions and cancellations of flights across IndiGo’s network.
+[2.3] Minister of Civil Aviation, Shri Kinjarapu Ram Mohan Naidu, personally chaired a high-level review meeting with IndiGo’s senior management in the presence of the Secretary, Civil Aviation, Director General of Civil Aviation (DGCA), senior officials of the Ministry, and the Airports Authority of India (AAI).
+[2.4] During the meeting, IndiGo presented data on cancellations and attributed the disruption to challenges in crew planning and implementation of the revised Flight Duty Time Limitations (FDTL) norms, along with seasonal weather-related constraints.
+[2.5] It was noted that the revised FDTL regulations were implemented in phases as per Hon’ble Court directions to ensure improved fatigue management and enhanced flight safety.
+[2.6] Shri Ram Mohan Naidu expressed clear displeasure regarding the manner in which the situation has been handled by the airline, and stressed that ample preparatory time had been available to ensure a seamless transition to the new regulatory requirements.
+[2.7] The Minister further directed IndiGo to urgently normalize operations and to ensure that there is no increase in airfares due to the current situation.
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 4.8–4.8.1 | p. 7 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 4.8 Scheduling Practices: Every Operator should endeavour to strike a balance between commercial imperatives and crew members’ ability to work effectively. FDTL limits given in this Document are the ‘outer limits’ and should be treated as such.
+[3.2] Operators should follow the following principles while developing the working schedules: 4.8.1 Provide adequate opportunity for rest and ‘night time’ sleep to each flight crew.
+</search_result>
+
+<search_result index="4" title="PIB: Minister's review meeting with IndiGo | issued 04 Dec 2025 | statement | p. 1">
+[4.1] The Minister instructed the airline to proactively inform passengers of any likely cancellations well in advance and to ensure that all necessary facilities, including hotel accommodation where required, are provided promptly to minimize inconvenience.
+[4.2] The Minister also held a meeting with senior officers of AAI and directed that all airport directors must continuously monitor the situation on the ground and extend full support to all stranded passengers.
+[4.3] He has instructed officials of MoCA to communicate the need for proper coordination among all stakeholders — including airports, ATC, and other airlines — to restore normalcy at the earliest.
+[4.4] The DGCA has been directed to conduct strict real-time monitoring of IndiGo’s operations, including field inspections at major airports, with special emphasis on passenger-handling arrangements and timely communication during delays and cancellations.
+[4.5] Officers have been deployed to IndiGo’s operational control centers for continuous oversight. The Ministry remains fully committed to ensuring smooth air travel and to safeguarding passenger rights and safety.
+[4.6] All aspects of IndiGo’s operational recovery and passenger support measures will continue to be closely monitored until full stability is achieved. **** Divyanshu Kumar
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 13.3 | p. 14 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 13.3 When a crew has undertaken duties in consecutive nights, then for transition to flights beyond period 0000 to 0600 hrs, he/ she should not be scheduled for a flight which is commencing prior to, at least 24 hrs including one local night from arrival of the flight and prior to company local night plus 2 hrs.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7.2.3 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 7.2.3 In case of augmented flight crew, the operator shall specify the in-flight rest scheme and shall include the division of duty and rest between the flight crew members being relieved.
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 9–9.2 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 9. SPLIT DUTY Split duty shall be as follows: Maximum Extension of the No. Consecutive hours of break Flight Duty Period 9.1 Less than 3 hours Nil A period equal to half the 9.2 Between 3hours and 10 hours consecutive hours break taken 9.3 >10 hours No extension permitted
+[7.2] a) Post-flight and Pre-flight duties / transport time will not be counted as part of break.
+[7.3] b) If the break is more than 6 consecutive hours or encroaches upon the WOCL, then operator will provide Suitable Accommodation. However, if the break is less than 6 hrs., the operator shall provide ‘Accommodation’ to the flight crew.
+[7.4] c) Parts of the Flight Duty Period before and after the break shall not exceed 10 hours.
+[7.5] d) The split duty shall count in full as FDP.
+[7.6] e) No extension shall be permitted if FDP encroaches night duty period
+</search_result>
+
+<search_result index="8" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 6–6.1 | p. 8 | page last revised: Rev 1 dated 8th JAN 2024">
+[8.1] 6 FLIGHT TIME, FLIGHT DUTY PERIOD AND DUTY PERIOD LIMITS: TWO PILOT OPERATION 6.1 The maximum flight time and maximum flight duty period during any 24 hrs are indicated in the following Table. Sub Para Maximum Flight Time Maximum Flight Duty Maximum No. Period (in Hours) of Landings 11:00 6 6.1.1 8 hrs 11.30 5 12:00 4
+[8.2] 12.30 3 6.1.2 9 hrs 13:00 2 6.1.3 10 hrs 13.00 1 For operations encroaching night duty 6.1.4 8 hrs 10:00 2
+</search_result>
+
+Answer for the rules as they stood on 20 December 2025.
+
+Question: Did IndiGo have to follow the night duty limits on 20 December 2025?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

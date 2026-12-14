@@ -1,0 +1,78 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- A statement issued after the date asked about can still report what applied on that date (for example, a later finding that a rule was not followed during a period). Use it for that period only.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 16–16.1 | pp. 15-16 | page last revised: Rev 1 dated 8th JAN 2024">
+[1.1] 16. UNFORSEEN OPERATIONAL CIRUMSTANCES 16.1 Flight Time, Flight Duty Period and Landing may be extended due to unforeseen operational circumstances as follows:
+[1.2] a) Flight Time by maximum of 01 hour.
+[1.3] b) FDP by maximum of 02 hours.
+[1.4] c) Only one extra landing may be carried out in the event of a diversion to complete the flight, including a consecutive night for completion of the flight.
+[1.5] d) The above is subject to a cumulative limit of maximum of 04 hours (Flight Time) and maximum of 08 hrs (FDP) during any period of 28 consecutive days.
+[1.6] e) In event of Flight Duty Period extension up to 01 hour or Flight Time extension up to 30 minutes, the rest shall increase by 02 hours.
+[1.7] f) In event of Flight Duty Period extension beyond 01 hour or Flight Time extension beyond 30 minutes, the rest shall increase by 04 hours.
+[1.8] g) Extension of the maximum basic FDP shall not be combined with split duty in the same duty period.
+[1.9] h) In case of not utilizing any flight time after commencement of FDP (Reporting) the crew can be utilized after a minimum of twice the time period spent after reporting subject to a minimum limit of 12 hours of rest. Note 1: Provisions of only para 8.1 to 8.4 can be extended by the limits
+[1.10] specified in 16.1 (a) and 16.1 (b). Note 2: PIC in consultation with other Flight Crew members will convey their willingness or consent to the Head of Operations for operating the flight. Note 3:
+[1.11] Head of Operations will submit a quarterly report to the DGCA on all the extensions granted under the provisions of Para 16.1.
+</search_result>
+
+<search_result index="2" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 12.4 | p. 13 | page last revised: Rev 1 dated 8th JAN 2024">
+[2.1] 12.4 Positioning should not count as an operating sector when planning or calculating a flight duty period.
+[2.2] Positioning shall be counted as a landing, if after a positioning journey, the crew spends less than the minimum rest period at suitable accommodation provided by the operator, and then extends FDP using Split Duty.
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 17.3–17.4 | p. 16 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 17.3 The operator shall also keep records of occasions when flight time and duty were extended as per Para 16 of this CAR. 17.4 If discretion was used for similar reasons on more than 20% of occasions when
+[3.2] a particular route or a route pattern is flown, for the seasonal schedule or minimum of 28 Flight Duty Periods, then the operator shall review and change the schedule or the crew scheduling arrangements so as to reduce the frequency at which such events occur.
+</search_result>
+
+<search_result index="4" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 11–11.2.2 | pp. 12-13 | page last revised: Rev 1 dated 8th JAN 2024">
+[4.1] 11. STANDBY 11.1 General 11.1.1 Operators shall include ‘Standby’ as part of their regular rosters and concerned flight crew shall be kept notified. 11.2 Standby Period 11.2.1 Standby period shall not extend beyond 12 hours. However, a maximum
+[4.2] standby at airport (with or without sleeping quarters) shall not exceed 8 hours. 11.2.2 If the standby period is at the airport and
+[4.3] a) Standby culminates into a flight duty then the total period (i.e. 100%) shall be counted towards the flight duty period and also towards cumulative duty period.
+[4.4] b) Standby does not culminate into a flight duty then the total period (i.e. 100%) shall be counted towards cumulative duty period.
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 6.2 | p. 9 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 6.2 The maximum duty period during any 24 hours shall not be more than one hour beyond maximum allowable Flight Duty Period as stated in Para 6.1 and Para 7. Note 1: Para 6.1.3 shall be applicable for operations encroaching night duty beyond ‘acclimatized’ zone. Note 2:
+[5.2] Para 6.1.4 shall only be applicable for flight operations within the ‘acclimatized’ zone. Note 3: Maximum number of Landings in Para 6.1.4 may be increased to 04 for Cargo Operations only. This shall not be applicable for the flight crew operating passenger flights in the same duty cycle.
+[5.3] The calculative rest period after such cargo operations shall be 24 hours including one local night from arrival of the flight and local night plus 2 hrs.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 12–12.3 | p. 13 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 12. POSITIONING 12.1 All the time spent on positioning on the behest of the operator shall be counted as duty.
+[6.2] 12.2 Positioning time should be a part of a flight duty period when it immediately precedes (i.e. without an intervening rest period) a flight duty period in which that person participates as a flight crew member.
+[6.3] 12.3 Positioning after operating a flight duty period without an intervening rest period shall be counted as duty period for determining the rest period.
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 10–10.1 | p. 11 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 10. MINIMUM REST PERIODS 10.1 Rest Period (Before the Flight) The minimum rest, which must be provided before undertaking a flight duty period, shall be:
+[7.2] a) At least as long as the preceding duty period, OR
+[7.3] b) i) 12 hours
+[7.4] ii) 18 hours for crossing more than 3, up to 7 time zones
+[7.5] iii) 36 hours for crossing more than 7 time zones whichever is greater. Note 1: When a crew is positioned within the ‘acclimatized’ zone to operate a flight (not within the purview of Para12), the rest after the positioning and before the flight will be 12 hrs, provided that rest stipulated at Para 10.1
+[7.6] above has been availed prior to the positioning. Note 2: For a Flight Crew operating between 3 to 7 Time Zones, and proceeding to farther Time Zones, the crew shall be provided a minimum rest, at lay over station, as per para 10.1, before proceeding beyond on the next Flight Duty Period.
+[7.7] The Time Zone difference for subsequent flight will be calculated from the place where the crew is acclimatized. Note 3: In case a flight crew returns to duty after leave, the minimum rest period of 10 hrs (from 0000hrs) shall be given. The leaves shall be considered as local days.
+</search_result>
+
+<search_result index="8" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 11.2.3–11.2.4 | p. 13 | page last revised: Rev 1 dated 8th JAN 2024">
+[8.1] 11.2.3 If the standby period is at home or in a hotel and culminates into duty
+[8.2] a) Within first 6 hours then no part of standby shall be considered as part of flight duty period or cumulative duty period.
+[8.3] b) At 6 hours or later then flight duty period shall be reduced by 50% of the standby time. 11.2.4 If standby period is at home or in a hotel and does not culminate into a duty then, 25% of its time shall be considered under cumulative duty.
+</search_result>
+
+Answer for the rules as they stood on 14 December 2026.
+
+Question: By how much can the flight duty period be extended because of unforeseen operational circumstances?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

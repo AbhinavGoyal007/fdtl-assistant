@@ -1,0 +1,64 @@
+SYSTEM
+You answer questions about India's flight duty time limitation (FDTL) rules for flight crew, using only the search results in the user's message. Each search result is a passage from a dated document. Its title names the document, version, issue date, status, paragraph and page.
+
+- Answer from the search results only, and cite the passage for each fact you state.
+- Rules change. When passages from different versions or from later orders disagree, go by what applied on the date the user gives, name that document, and mention the other text only when it matters to the question.
+- If an order or letter withdrew, suspended or exempted a rule, say so and give its date.
+- A statement issued after the date asked about can still report what applied on that date (for example, a later finding that a rule was not followed during a period). Use it for that period only.
+- If the search results don't answer the question, say plainly that the documents found don't answer it and what is missing. Don't fill gaps from general knowledge.
+- Start with a direct answer in one or two sentences, then any conditions. Stay under 150 words. Plain text, no headings or lists.
+
+USER
+
+<search_result index="1" title="Lok Sabha Q485: Pilot duty norms | issued 25 Jul 2024 | statement | p. 1">
+[1.1] GOVERNMENT OF INDIA MINISTRY OF CIVIL AVIATION LOK SABHA UNSTARRED QUESTION NO. : 485 (To be answered on the 25th July 2024) PILOT DUTY NORMS 485. SHRI SELVAGANAPATHI T.M. Will the Minister of CIVIL AVIATION be pleased to state:-
+[1.2] (a) whether it is a fact that the Directorate General of Civil Aviation has brought out new pilot duty norms which have been implemented from 1.6.2024 and if so, the details thereof;
+[1.3] (b) whether it is also true that recent pilot deaths has led to the urgency of the implementation of the said norms and if so, the details thereof;
+[1.4] (c) the guidelines prescribed in the new duty norms for the pilots;
+[1.5] (d) whether it is also true that most of the airlines have urged the government to postpone the implementation of the said norms; and
+[1.6] (e) if so, the decision of the DGCA in this regard? ANSWER Minister of State in the Ministry of CIVIL AVIATION (Shri Murlidhar Mohol)
+[1.7] (a) to (e): DGCA has issued Revision 2 to CAR Section 7 Series J Part III Issue III dated 26.03.2024 which contains pilots duty norms. As per para 2.2
+[1.8] of the CAR all operators engaged in scheduled air transport operations may continue to operate in compliance with CAR Section 7 Series J Part III Issue III Revision I dated 24th April,2019 till approval of their respective scheme in compliance with the aforesaid Revision 2 of the CAR.
+[1.9] Rule 39B of the Aircraft Rules, 1937 regarding Medical Standards of flight crew stipulates that no license or rating required for any of the personnel of the aircraft shall be issued or renewed unless the applicant undergoes a
+</search_result>
+
+<search_result index="2" title="Lok Sabha Q485: Pilot duty norms | issued 25 Jul 2024 | statement | pp. 1-2">
+[2.1] medical examination with an approved medical authority and satisfies the medical standards as notified by the Director General. In compliance with the same, DGCA has issued regulations which specify the medical requirements for flight crew license and ratings.
+[2.2] The regulations are based on the provisions of ICAO Annex 1 and its amendments. For a commercial pilot's license, a Class 1 medical assessment is required which is carried out by medical boards at the Indian Air Force Medical Centers.
+[2.3] As such, the medical screenings of the pilots is done from time to time based on international practices. *****
+</search_result>
+
+<search_result index="3" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 4.8.2–4.9 | pp. 7-8 | page last revised: Rev 1 dated 8th JAN 2024">
+[3.1] 4.8.2 Avoid combination of long duty periods with min rest period in planning patterns and plan sufficient rest periods after long flight duty periods. 4.8.3 Avoid alternating night / day or late night / early morning duties. 4.8.4 Distribute the amount of work, especially fatigue inducing duties, equally
+[3.2] amongst available flight crew. 4.9 Operators shall ensure that annual training regarding fatigue, its effect on flight crew and measures to mitigate fatigue is imparted to all personnel responsible for implementation of various provisions of this CAR.
+</search_result>
+
+<search_result index="4" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 1.2 | p. 1 | page last revised: Rev 2 dated 26 MAR 2024">
+[4.1] 1.2 In order to enhance safety of aircraft operations and in exercise of powers conferred under Rule 42A of the Aircraft Rules, 1937, read with Rule 133A of Aircraft Rules, 1937, the following Flight Time, Flight Duty Period, Duty Period and Rest Period Limitations for Flight Crew are issued for information, guidance, and compliance by all concerned.
+</search_result>
+
+<search_result index="5" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 7.2.3 | p. 10 | page last revised: Rev 1 dated 8th JAN 2024">
+[5.1] 7.2.3 In case of augmented flight crew, the operator shall specify the in-flight rest scheme and shall include the division of duty and rest between the flight crew members being relieved.
+</search_result>
+
+<search_result index="6" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 4–4.1 | p. 6 | page last revised: Rev 1 dated 8th JAN 2024">
+[6.1] 4 OPERATOR’S RESPONSIBILITY 4.1 Every operator shall establish a scheme for complying with the limitations for Flight Time, Flight Duty Periods, Duty Periods and Rest Periods specified in this CAR in respect of flight crew members.
+[6.2] The operator shall ensure adequate buffer margin in roster planning w.r.t maximum allowable flight time, flight duty period and duty period. The following shall also be defined in the scheme:
+</search_result>
+
+<search_result index="7" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 14.2.4 | p. 14 | page last revised: Rev 1 dated 8th JAN 2024">
+[7.1] 14.2.4 Before assigning the trainer and the trainee for base training flight the crew member must be provided with the minimum rest period as laid down in para 10.
+</search_result>
+
+<search_result index="8" title="DGCA CAR 7-J-III (Rev 2) | Issue III, Rev 2 | issued 26 Mar 2024 | no later replacement in this library | para 2–2.2 | p. 2 | page last revised: Rev 2 dated 26 MAR 2024">
+[8.1] 2. APPLICABILITY 2.1 This CAR is applicable to all Operators and flight crew members engaged in Scheduled Air Transport Operations.
+[8.2] 2.2 All operators engaged in scheduled air transport operations may continue to operate in compliance with CAR Section 7 Series J Part III Issue III dated 24th April 2019 till approval of their respective scheme in compliance with this CAR.
+</search_result>
+
+Answer for the rules as they stood on 01 August 2024.
+
+Question: Were the new pilot duty norms implemented from 1 June 2024?
+
+Reply with JSON only, in this shape:
+{"answer": [{"text": "one or two sentences of your answer", "cite": ["2.1", "2.3"]}, ...]}
+Split your answer into pieces; for each piece list the ids of the blocks that support it ("2.3" means result 2, block 3). A piece with no support has an empty "cite" list.

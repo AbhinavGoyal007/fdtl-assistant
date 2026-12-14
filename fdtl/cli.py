@@ -135,7 +135,13 @@ def cmd_eval(args) -> int:
     from .evaluate import run
 
     name = args.name or dt.datetime.now().strftime("%Y%m%d-%H%M%S")
-    folder = run(name, with_answers=args.answers, today=dt.date.today(), only=set(args.only or []) or None)
+    folder = run(
+        name,
+        with_answers=args.answers,
+        today=dt.date.today(),
+        only=set(args.only or []) or None,
+        saved_answers=args.saved_answers,
+    )
     print((folder / "summary.md").read_text(encoding="utf-8"))
     return 0
 
@@ -211,7 +217,12 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_find)
 
     p = sub.add_parser("eval", help="run the labelled questions")
-    p.add_argument("--answers", action="store_true", help="also ask the model (costs API credits)")
+    p.add_argument("--answers", action="store_true", help="also ask the model (needs ANTHROPIC_API_KEY)")
+    p.add_argument(
+        "--saved-answers",
+        action="store_true",
+        help="score the replies saved in eval/runs/<name>/answers/ (written by a Claude session from the prompts/ files)",
+    )
     p.add_argument("--name", help="run name (default: timestamp)")
     p.add_argument("--only", nargs="*", help="question ids")
     p.set_defaults(func=cmd_eval)

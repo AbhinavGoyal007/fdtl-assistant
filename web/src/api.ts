@@ -38,6 +38,7 @@ export type AskResponse = {
     latency_ms: number;
   } | null;
   error: string | null;
+  note: string | null;
   sent: string[];
   candidates: Candidate[];
   timings_ms: Record<string, number>;
